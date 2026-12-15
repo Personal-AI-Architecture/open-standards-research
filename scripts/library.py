@@ -40,13 +40,18 @@ def validate(d):
     for field in ('sources', 'use_cases'):
         ids = [item['id'] for item in d[field]]
         require(len(set(ids)) == len(ids) and all(map(valid_id, ids)), key + ': duplicate or bad ID')
-    refs = {item['id']: item['url'] for item in d['sources']}
+    refs = set()
+    for source in d['sources']:
+        url = source.get('url')
+        require(isinstance(url, str) and url.strip(),
+                f"{key}: source {source['id']} requires a nonblank URL")
+        refs.add(source['id'])
     require(d['use_cases'], key)
     for u in d['use_cases']:
         for field in ('research_status', 'braindrive_status'):
             require(u[field] in VOC[field], key + ': ' + field)
         require(u['reason'] and 'reconsider_when' in u, key)
-        require(set(u['evidence']) <= refs.keys(), key + ': bad reference')
+        require(set(u['evidence']) <= refs, key + ': bad reference')
         if u['research_status'] not in ('unknown', 'identified') or u['braindrive_status'] == 'in-use':
             require(u['evidence'], key + ': evidence required')
         if u['research_status'] in ('validated', 'production-proven', 'prototyped'):
@@ -140,7 +145,8 @@ def render():
 
 def check_links():
     for path in Path('.').rglob('*.md'):
-        for url in re.findall(r'\]\(([^)]+)\)', path.read_text()):
+        for url in re.findall(r'\]\(([^)]*)\)', path.read_text()):
+            require(url.strip(), f'{path}: blank link destination')
             if '://' in url or url.startswith('mailto:'):
                 continue
             target, _, anchor = url.partition('#')

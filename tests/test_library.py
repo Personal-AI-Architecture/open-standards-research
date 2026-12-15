@@ -36,6 +36,24 @@ class LibraryTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 lib.validate(dict(self.record, use_cases=[dict(case, **edit)]))
 
+    def test_validated_report_requires_nonblank_url(self):
+        report = {'id': 'trial', 'url': '../experiments/trial.md'}
+        self.record['sources'].append(report)
+        case = self.record['use_cases'][0]
+        case.update(research_status='validated', evidence=['trial'], report='trial',
+                    criteria='A cancelled reservation restores the balance.', outcome='passed')
+        lib.validate(self.record)
+        for url in ('', ' \t '):
+            report['url'] = url
+            with self.subTest(url=url), self.assertRaisesRegex(ValueError, 'trial'):
+                lib.validate(self.record)
+
+    def test_all_sources_require_url_strings(self):
+        for fields in ({}, {'url': None}, {'url': 42}, {'url': ' '}):
+            sources = self.record['sources'] + [{'id': 'uncited', **fields}]
+            with self.subTest(fields=fields), self.assertRaisesRegex(ValueError, 'uncited'):
+                lib.validate(dict(self.record, sources=sources))
+
     def test_duplicate_id(self):
         shutil.copy(self.path, 'technologies/copy.md')
         with self.assertRaises(ValueError):
@@ -45,6 +63,12 @@ class LibraryTest(unittest.TestCase):
         Path('README.md').write_text('[missing](absent.md)')
         with self.assertRaises(ValueError):
             lib.check_links()
+
+    def test_blank_link_destination(self):
+        for url in ('', ' \t '):
+            Path('README.md').write_text(f'[report]({url})')
+            with self.subTest(url=url), self.assertRaisesRegex(ValueError, 'README.md'):
+                lib.check_links()
 
     def test_missing_anchor(self):
         Path('standards-and-frameworks.md').write_text('empty')
