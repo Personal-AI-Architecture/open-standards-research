@@ -1,0 +1,18 @@
+# Research questions
+
+- [Can I read, move and recover my data independently?](memory-storage.md)
+- [Can I switch between local and hosted models?](models-inference.md)
+- [How should I build and run agents?](agent-frameworks.md)
+- [How can I package capabilities for reuse across systems?](skills-plugins.md)
+- [How can my AI use outside services?](tools-connections.md)
+- [How can interactive experiences travel between hosts?](interactive-apps.md)
+- [Who controls identity, credentials and account connections?](identity-authentication.md)
+- [How do I limit and audit what an agent can do?](permissions-security.md)
+- [How can I isolate third-party code?](sandboxes-execution.md)
+- [How do I run and recover unattended work?](scheduling-workflows.md)
+- [How can independent systems exchange information and delegate work?](ai-communication.md)
+- [How do I find, verify and install capabilities?](discovery-distribution.md)
+- [How do builders bill and transact directly with customers?](payments-commerce.md)
+- [How do I measure behavior, cost and reliability?](observability-evals.md)
+- [Where can the owner run the system?](hosting-deployment.md)
+- [Who can change the rules and how can the community respond?](governance.md)

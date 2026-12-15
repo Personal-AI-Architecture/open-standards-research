@@ -1,0 +1,56 @@
+{
+  "categories": {
+    "memory-storage": "Can I read, move and recover my data independently?",
+    "models-inference": "Can I switch between local and hosted models?",
+    "agent-frameworks": "How should I build and run agents?",
+    "skills-plugins": "How can I package capabilities for reuse across systems?",
+    "tools-connections": "How can my AI use outside services?",
+    "interactive-apps": "How can interactive experiences travel between hosts?",
+    "identity-authentication": "Who controls identity, credentials and account connections?",
+    "permissions-security": "How do I limit and audit what an agent can do?",
+    "sandboxes-execution": "How can I isolate third-party code?",
+    "scheduling-workflows": "How do I run and recover unattended work?",
+    "ai-communication": "How can independent systems exchange information and delegate work?",
+    "discovery-distribution": "How do I find, verify and install capabilities?",
+    "payments-commerce": "How do builders bill and transact directly with customers?",
+    "observability-evals": "How do I measure behavior, cost and reliability?",
+    "hosting-deployment": "Where can the owner run the system?",
+    "governance": "Who can change the rules and how can the community respond?"
+  },
+  "types": [
+    "specification",
+    "standard",
+    "protocol",
+    "framework",
+    "library",
+    "runtime",
+    "tool",
+    "commercial-service",
+    "software",
+    "governance-model"
+  ],
+  "research_status": [
+    "unknown",
+    "identified",
+    "researched",
+    "compared",
+    "prototyped",
+    "validated",
+    "production-proven"
+  ],
+  "braindrive_status": [
+    "unknown",
+    "in-use",
+    "planned",
+    "candidate",
+    "watching",
+    "set-aside"
+  ],
+  "self_hostable": [
+    "yes",
+    "partial",
+    "no",
+    "unknown",
+    "not-applicable"
+  ]
+}

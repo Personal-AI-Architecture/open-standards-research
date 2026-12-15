@@ -1,0 +1,4545 @@
+{
+  "records": [
+    {
+      "categories": [
+        "identity-authentication",
+        "permissions-security"
+      ],
+      "id": "1password",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Proprietary service. Its JavaScript and Go SDKs are MIT ([JavaScript SDK](https://github.com/1Password/onepassword-sdk-js), [Go SDK](https://github.com/1Password/onepassword-sdk-go), read 2026-11-09). Other products not rechecked.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "1Password",
+      "path": "technologies/1password.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#1password"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://developer.1password.com/docs/sdks/"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://github.com/1Password/onepassword-sdk-js"
+        },
+        {
+          "id": "ref-3",
+          "url": "https://github.com/1Password/onepassword-sdk-go"
+        }
+      ],
+      "summary": "A commercial password and secrets manager with developer tools, including SDKs and a CLI for reading secrets in code.",
+      "types": [
+        "commercial-service"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "identity-authentication",
+          "reason": "A candidate for credential storage and controlled use by the local broker, so the model and untrusted code never see raw values. It has not been verified as an end-to-end OAuth broker for any provider's consent, refresh and revocation. Building block 4. [developer docs](https://developer.1password.com/docs/sdks/)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "ai-communication"
+      ],
+      "id": "a2a-agent2agent",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache 2.0 ([repo](https://github.com/a2aproject/A2A)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "A2A (Agent2Agent)",
+      "path": "technologies/a2a-agent2agent.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#a2a-agent2agent"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/a2aproject/A2A"
+        }
+      ],
+      "summary": "An open protocol for agents on different systems to find and call each other.",
+      "types": [
+        "protocol"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "ai-communication",
+          "reason": "Optional way for agents to work with remote agents. Building block 11. rows 3 and 11, [repo](https://github.com/a2aproject/A2A)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "interactive-apps"
+      ],
+      "id": "a2ui-google",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache-2.0 (confirmed 2026-11-09). Spec v1.0; SDKs pre-1.0.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "A2UI (Google)",
+      "path": "technologies/a2ui-google.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#a2ui-google"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://a2ui.org/reference/components/"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://a2ui.org/specification/v1.0-a2ui/"
+        },
+        {
+          "id": "ref-3",
+          "url": "https://a2ui.org/guides/a2ui-in-mcp-apps"
+        },
+        {
+          "id": "ref-4",
+          "url": "https://a2ui.org/guides/a2ui-in-mcp-apps/"
+        },
+        {
+          "id": "ref-5",
+          "url": "https://github.com/a2ui-project/a2ui"
+        },
+        {
+          "id": "ref-6",
+          "url": "https://docs.copilotkit.ai/adk/generative-ui/a2ui"
+        }
+      ],
+      "summary": "An open standard for agents to describe screens as JSON built only from a catalog of approved parts that the host keeps and draws itself, so nothing generated runs as code. Built for models to generate a piece at a time. Checked 2026-11-09: spec v1.0 is current (updated 2026-06-08); SDKs are pre-1.0 (a2ui-core 0.5.0); published renderers for Lit, Angular and React, with Flutter and SwiftUI listed but not yet published; about 17k stars, very active. The basic catalog has 17 parts (Row, Column, List, Text, Image, Icon, Video, Divider, Button, TextField, CheckBox, Slider, DateTimeInput, ChoicePicker, Card, Modal, Tabs), with custom catalogs as the extension path; no table, chart, form container, board, rich text editor or diff view. Data binds by JSON Pointer; actions either send an event to the agent or run a catalog function on the renderer. Its MCP Apps guide renders A2UI inside an MCP App, with clicks forwarded to the server as tool calls (the sample uses the older v0.8 messages) ([components](https://a2ui.org/reference/components/), [v1.0 spec](https://a2ui.org/specification/v1.0-a2ui/), [MCP Apps guide](https://a2ui.org/guides/a2ui-in-mcp-apps)).",
+      "types": [
+        "specification"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "interactive-apps",
+          "reason": "An optional screen-generation choice that can be bundled inside a portable MCP App ([A2UI guide](https://a2ui.org/guides/a2ui-in-mcp-apps/)). It does not replace MCP Apps. We may use one, both or neither; to evaluate before 2b is sized. It keeps its role for screen-only apps built without code in 2b: the package carries the description plus a standard screen, and BrainDrive supplies the approved parts and the registered Memory-tools server. Building block 17. [repo](https://github.com/a2ui-project/a2ui), [CopilotKit integration](https://docs.copilotkit.ai/adk/generative-ui/a2ui)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "interactive-apps"
+      ],
+      "id": "adaptive-cards",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "MIT ([repo](https://github.com/microsoft/AdaptiveCards), read 2026-11-09).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Adaptive Cards",
+      "path": "technologies/adaptive-cards.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#adaptive-cards"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/microsoft/AdaptiveCards"
+        }
+      ],
+      "summary": "A Microsoft format for exchanging card content in a common way across hosts.",
+      "types": [
+        "specification"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "interactive-apps",
+          "reason": "A candidate at the card layer, not mandatory (guide block 17). Building block 17. [repo](https://github.com/microsoft/AdaptiveCards)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "interactive-apps"
+      ],
+      "id": "ag-ui",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "MIT ([repo](https://github.com/ag-ui-protocol/ag-ui)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "AG-UI",
+      "path": "technologies/ag-ui.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#ag-ui"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/ag-ui-protocol/ag-ui"
+        }
+      ],
+      "summary": "A protocol that streams agent events to a frontend. Packages are at 1.0.1.",
+      "types": [
+        "protocol"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "interactive-apps",
+          "reason": "A possible shortcut for channels and mobile. Building block 17.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "observability-evals"
+      ],
+      "id": "agent-eval-vercel-labs",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "MIT ([repo](https://github.com/vercel-labs/agent-eval), per Codex review 2026-11-07).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Agent Eval (Vercel Labs)",
+      "path": "technologies/agent-eval-vercel-labs.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#agent-eval-vercel-labs"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/vercel-labs/agent-eval"
+        }
+      ],
+      "summary": "A separate evaluation framework for coding agents with Docker or Vercel Sandbox, repeat runs and separate verifiers (per Codex review 2026-11-07).",
+      "types": [
+        "tool"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "observability-evals",
+          "reason": "Self-hosted evaluation of BrainDrive Code via Docker. Building block 9. [repo](https://github.com/vercel-labs/agent-eval)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "skills-plugins",
+        "discovery-distribution",
+        "governance"
+      ],
+      "id": "agent-plugins-10",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Spec text is CC-BY-4.0 and code is Apache 2.0 ([site](https://agent-plugins.org), [spec](https://agent-plugins.org/specification)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Agent Plugins 1.0",
+      "path": "technologies/agent-plugins-10.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#agent-plugins-10"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://agent-plugins.org"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://agent-plugins.org/specification"
+        },
+        {
+          "id": "ref-3",
+          "url": "https://github.com/agentplugins/agent-plugins-spec/blob/main/GOVERNANCE.md"
+        },
+        {
+          "id": "ref-4",
+          "url": "https://github.com/agentplugins/agent-plugins-spec/blob/main/MAINTAINERS.md"
+        }
+      ],
+      "summary": "An open, vendor-neutral package format for Agent Skills and MCP servers: a `plugin.json`, a `skills/` folder and an `mcp.json`. Version 1.0.0 is published; 1.1.0 is a working draft. It covers only skills and MCP servers; distribution, installation, permissions, agents, hooks and credentials are left to each client.",
+      "types": [
+        "specification"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "unknown",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "skills-plugins",
+          "reason": "Gives an Expert one portable folder. BrainDrive-only content goes in an `ai.braindrive/` folder on top. Building blocks 16, 15 (and 2 in Phase 2).",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "skills-plugins",
+        "governance"
+      ],
+      "id": "agent-skills",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Code is Apache 2.0 and documentation is CC-BY-4.0 ([repo](https://github.com/agentskills/agentskills)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Agent Skills",
+      "path": "technologies/agent-skills.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#agent-skills"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/agentskills/agentskills"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://github.com/agentskills/agentskills/blob/main/GOVERNANCE.md"
+        }
+      ],
+      "summary": "An open format for skills: a folder with a `SKILL.md` file, instructions and optional scripts. The spec is at agentskills.io, and Strands and Google ADK both load it (ADK support is experimental). It is a published standard that moved to open governance on 2026-11-04.",
+      "types": [
+        "specification"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "unknown",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "skills-plugins",
+          "reason": "Skills become standard folders inside a plugin, so BrainDrive does not invent its own. Building block 16.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "tools-connections"
+      ],
+      "id": "agent-browser-and-agent-desktop-vercel-labs",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache-2.0 ([agent-browser](https://github.com/vercel-labs/agent-browser), [agent-desktop](https://github.com/vercel-labs/agent-desktop), per Codex review 2026-11-07).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "agent-browser and agent-desktop (Vercel Labs)",
+      "path": "technologies/agent-browser-and-agent-desktop-vercel-labs.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#agent-browser-and-agent-desktop-vercel-labs"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/vercel-labs/agent-browser"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://github.com/vercel-labs/agent-desktop"
+        }
+      ],
+      "summary": "Two open-source tools for browser and accessibility-tree computer use (per Codex review 2026-11-07).",
+      "types": [
+        "tool"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "tools-connections",
+          "reason": "Desktop and self-host computer use, behind BrainDrive permissions, sandboxing and redaction. Building block 3. [agent-browser](https://github.com/vercel-labs/agent-browser), [agent-desktop](https://github.com/vercel-labs/agent-desktop)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "tools-connections"
+      ],
+      "id": "agentgateway",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache-2.0 ([repo](https://github.com/agentgateway/agentgateway)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "agentgateway",
+      "path": "technologies/agentgateway.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#agentgateway"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://agentgateway.dev/docs/standalone/latest/mcp/"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://github.com/agentgateway/agentgateway"
+        }
+      ],
+      "summary": "An open-source gateway for MCP. It handles OAuth and JWT sign-in, tool-level rules written in CEL, per-target policies and OpenTelemetry. Rate limiting is not confirmed on the MCP docs page. The release version was not confirmed.",
+      "types": [
+        "tool"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "tools-connections",
+          "reason": "A candidate for the internet-facing Gateway. It could supply sign-in, tool filtering and telemetry, at the cost of a second process in front of the server. Per-host rules need it to tell hosts apart by token or client ID. To evaluate before building. Building blocks 12, 13. [docs](https://agentgateway.dev/docs/standalone/latest/mcp/)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "agent-frameworks"
+      ],
+      "id": "ai-sdk-7-harnessagent-vercel",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Open source; exact license not checked ([AI SDK 7](https://vercel.com/changelog/ai-sdk-7)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "AI SDK 7 HarnessAgent (Vercel)",
+      "path": "technologies/ai-sdk-7-harnessagent-vercel.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#ai-sdk-7-harnessagent-vercel"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://vercel.com/changelog/ai-sdk-7"
+        }
+      ],
+      "summary": "An open-source AI SDK 7 primitive that normalizes Codex, Claude Code and Pi harnesses behind one interface (per Codex review 2026-11-07).",
+      "types": [
+        "framework"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "agent-frameworks",
+          "reason": "Consumed behind BrainDrive's agent adapter for the managed builder. Building blocks 1, 2. [AI SDK 7](https://vercel.com/changelog/ai-sdk-7)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "interactive-apps"
+      ],
+      "id": "ai-sdk-ui-vercel",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache 2.0, as part of the AI SDK repo ([repo](https://github.com/vercel/ai), read 2026-11-09).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "AI SDK UI (Vercel)",
+      "path": "technologies/ai-sdk-ui-vercel.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#ai-sdk-ui-vercel"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/vercel/ai"
+        }
+      ],
+      "summary": "The chat and streaming UI part of Vercel's AI SDK.",
+      "types": [
+        "library"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "interactive-apps",
+          "reason": "Optional for BrainDrive's own chat. Per the 2026-11-08 guide, using it only in the host's chat improves BrainDrive but is not app portability, because those screens do not travel with the owner. Building block 17. [repo](https://github.com/vercel/ai)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "scheduling-workflows"
+      ],
+      "id": "asyncapi-v31",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache 2.0 ([repo](https://github.com/asyncapi/spec)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "AsyncAPI v3.1",
+      "path": "technologies/asyncapi-v31.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#asyncapi-v31"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/asyncapi/spec"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://www.asyncapi.com/about"
+        }
+      ],
+      "summary": "A spec for describing event-driven APIs.",
+      "types": [
+        "specification"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "scheduling-workflows",
+          "reason": "Documents the events a schedule or trigger uses. Building blocks 10, 11. [repo](https://github.com/asyncapi/spec)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "permissions-security"
+      ],
+      "id": "authzen-opa-cedar-and-openfga",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "AuthZEN: spec license not confirmed. OPA, Cedar and OpenFGA: Apache 2.0 ([OPA](https://github.com/open-policy-agent/opa), [Cedar](https://github.com/cedar-policy/cedar), [OpenFGA](https://github.com/openfga/openfga)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "AuthZEN, OPA, Cedar and OpenFGA",
+      "path": "technologies/authzen-opa-cedar-and-openfga.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#authzen-opa-cedar-and-openfga"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/open-policy-agent/opa"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://github.com/cedar-policy/cedar"
+        },
+        {
+          "id": "ref-3",
+          "url": "https://github.com/openfga/openfga"
+        },
+        {
+          "id": "ref-4",
+          "url": "https://openid.net/specs/authorization-api-1_0.html"
+        },
+        {
+          "id": "ref-5",
+          "url": "https://github.com/cedar-policy/cedar/blob/main/self-assessment.md"
+        }
+      ],
+      "summary": "AuthZEN 1.0 is a Final OpenID spec (January 2026) for asking \"is this allowed\". OPA, Cedar and OpenFGA are engines that answer. They are alternatives, not a set of three.",
+      "types": [
+        "protocol",
+        "software"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "permissions-security",
+          "reason": "Decision machinery for permissions. Building block 6.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "payments-commerce"
+      ],
+      "id": "autumn",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Not confirmed; the docs say open source, but the server repo was not found.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Autumn",
+      "path": "technologies/autumn.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#autumn"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/billing.md"
+        }
+      ],
+      "summary": "A billing and entitlement layer on top of Stripe for credits, usage limits and plans.",
+      "types": [
+        "software"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "set-aside",
+          "evidence": [
+            "legacy",
+            "comparison"
+          ],
+          "id": "payments-commerce",
+          "reason": "Parked until its license can be confirmed.",
+          "reconsider_when": null,
+          "research_status": "compared"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "memory-storage"
+      ],
+      "id": "basic-memory",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "AGPL-3.0.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "basic-memory",
+      "path": "technologies/basic-memory.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#basic-memory"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/basicmachines-co/basic-memory"
+        }
+      ],
+      "summary": "Local Markdown notes with YAML frontmatter and wikilinks, a SQLite index and tools to read, search, list, write, edit, move and delete. It has no local version history (cloud only). The version is around v0.23; the release date was not confirmed.",
+      "types": [
+        "software"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "memory-storage",
+          "reason": "A design reference for the Memory-tools server only. Its license is strong copyleft, so do not depend on it. Building block 2. [repo](https://github.com/basicmachines-co/basic-memory)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "tools-connections",
+        "interactive-apps"
+      ],
+      "id": "chat-sdk-vercel",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "MIT ([repo](https://github.com/vercel/chat)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Chat SDK (Vercel)",
+      "path": "technologies/chat-sdk-vercel.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#chat-sdk-vercel"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/vercel/chat"
+        }
+      ],
+      "summary": "A Vercel library for bots on Slack, Teams, Google Chat, Discord, Telegram, GitHub, Linear and WhatsApp. It is not tied to Vercel hosting.",
+      "types": [
+        "library"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "tools-connections",
+          "reason": "One way to deliver to many channels. Building block 17. [repo](https://github.com/vercel/chat)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "agent-frameworks"
+      ],
+      "id": "claude-agent-sdk",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "The repo's license file is MIT, but its README says use is governed by Anthropic's Commercial Terms of Service, including for products you offer to your own customers ([repo](https://github.com/anthropics/claude-agent-sdk-python)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Claude Agent SDK",
+      "path": "technologies/claude-agent-sdk.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#claude-agent-sdk"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/anthropics/claude-agent-sdk-python"
+        }
+      ],
+      "summary": "Anthropic's SDK for building agents on Claude. Maturity is not stated in the pack.",
+      "types": [
+        "library"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "agent-frameworks",
+          "reason": "A way to build BrainDrive Code on a proven coding agent. Building blocks 1, 2, 3, 16.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "agent-frameworks"
+      ],
+      "id": "claude-code-wrapping",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Proprietary: all rights reserved, use subject to Anthropic's Commercial Terms of Service ([repo](https://github.com/anthropics/claude-code)). Wrapping may bar reselling usage. Not confirmed.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Claude Code (wrapping)",
+      "path": "technologies/claude-code-wrapping.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#claude-code-wrapping"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/anthropics/claude-code"
+        }
+      ],
+      "summary": "Anthropic's coding agent. A prior Library experiment (archived 2026-09-24) found a custom harness slower and less accurate than working directly in Claude Code.",
+      "types": [
+        "tool"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "agent-frameworks",
+          "reason": "An option for the owner's own coding agent with the builder kit; wrapping it in the managed builder waits on Anthropic's terms. Building blocks 1, 3.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "agent-frameworks",
+        "hosting-deployment"
+      ],
+      "id": "claude-managed-agents",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Proprietary service.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Claude Managed Agents",
+      "path": "technologies/claude-managed-agents.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#claude-managed-agents"
+        }
+      ],
+      "summary": "Anthropic's hosted agent service. It has been in public beta since 2026-04, supports Claude models only, and is not ZDR-eligible.",
+      "types": [
+        "commercial-service"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "set-aside",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "agent-frameworks",
+          "reason": "A ready hosted runtime with sandboxes, vaults and memory. Building blocks 1, 3, 13.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "skills-plugins"
+      ],
+      "id": "claude-plugin-manifest",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Not confirmed. The plugin reference does not state a license for the format itself ([docs](https://code.claude.com/docs/en/plugins-reference)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Claude plugin manifest",
+      "path": "technologies/claude-plugin-manifest.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#claude-plugin-manifest"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://code.claude.com/docs/en/plugins-reference"
+        }
+      ],
+      "summary": "A `.claude-plugin/plugin.json` file that lets a plugin folder open in Claude Code. Only `name` is required, and the manifest itself is optional.",
+      "types": [
+        "specification"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "skills-plugins",
+          "reason": "An optional matching manifest so the same Expert package opens in Claude. Building blocks 16, 15.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "scheduling-workflows"
+      ],
+      "id": "cloudevents",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache 2.0 ([repo](https://github.com/cloudevents/spec)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "CloudEvents",
+      "path": "technologies/cloudevents.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#cloudevents"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/cloudevents/spec"
+        }
+      ],
+      "summary": "A standard shape for event messages.",
+      "types": [
+        "standard"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "scheduling-workflows",
+          "reason": "A common form for triggers. Building blocks 10, 11. [repo](https://github.com/cloudevents/spec)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "hosting-deployment"
+      ],
+      "id": "cloudflare-tunnel",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "To confirm before use.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Cloudflare Tunnel",
+      "path": "technologies/cloudflare-tunnel.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#cloudflare-tunnel"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/"
+        }
+      ],
+      "summary": "A service that lets a home server be reached from the internet through an outbound-only connection (`cloudflared`), with no open inbound ports. It needs a Cloudflare account. Cost and domain needs were not confirmed.",
+      "types": [
+        "commercial-service"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "hosting-deployment",
+          "reason": "Reachability for the Gateway, so cloud hosts such as claude.ai and ChatGPT can connect. The public address must serve the OAuth metadata and a stable HTTPS origin, and an internet-facing server needs audience checks, rate limits and TLS. Anthropic's MCP tunnels are a research preview for the Claude API only and do not help Claude Desktop or ChatGPT. Tailscale Funnel is covered under [Tailscale remote access](tailscale-remote-access.md). Building block 13. [docs](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "agent-frameworks"
+      ],
+      "id": "crewai",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "MIT ([repo](https://github.com/crewAIInc/crewAI)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "CrewAI",
+      "path": "technologies/crewai.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#crewai"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/crewAIInc/crewAI"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/agent-frameworks.md"
+        }
+      ],
+      "summary": "An open Python framework for role-based teams of agents. A commercial suite (AMP) adds a control plane and managed deployment.",
+      "types": [
+        "framework"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "legacy",
+            "comparison"
+          ],
+          "id": "agent-frameworks",
+          "reason": "A fit for cooperating role-based teams. Building blocks 1, 11. [repo](https://github.com/crewAIInc/crewAI)",
+          "reconsider_when": null,
+          "research_status": "compared"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "scheduling-workflows"
+      ],
+      "id": "dbos-and-restate",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "DBOS Python library is MIT ([repo](https://github.com/dbos-inc/dbos-transact-py)). Restate's server is BSL 1.1 with an extra use grant that bars using it for a public Restate platform service, meaning a managed service where third parties register and run their own deployments ([license](https://github.com/restatedev/restate/blob/main/LICENSE)). Restate needs a license review for BrainDrive's hosting design before any use.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "DBOS and Restate",
+      "path": "technologies/dbos-and-restate.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#dbos-and-restate"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/dbos-inc/dbos-transact-py"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://github.com/restatedev/restate/blob/main/LICENSE"
+        },
+        {
+          "id": "ref-3",
+          "url": "https://github.com/dbos-inc"
+        },
+        {
+          "id": "ref-4",
+          "url": "https://github.com/restatedev/restate"
+        }
+      ],
+      "summary": "Two durable runtimes. DBOS is a Postgres-backed Python library. Restate is a server for resilient applications.",
+      "types": [
+        "runtime"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "scheduling-workflows",
+          "reason": "Durable steps and schedules without Temporal. Building blocks 7, 10.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "permissions-security",
+        "sandboxes-execution",
+        "hosting-deployment"
+      ],
+      "id": "docker",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Moby (Docker Engine upstream) is Apache 2.0 ([repo](https://github.com/moby/moby)). The OCI image spec is Apache 2.0 ([repo](https://github.com/opencontainers/image-spec)). The Dev Containers spec is CC-BY-4.0 ([repo](https://github.com/devcontainers/spec)). Docker Desktop is not described as open source; it is free for personal use and for companies under 250 employees and $10M revenue, and paid above that ([Docker docs](https://docs.docker.com/subscription/desktop-license/)). Sandbox providers: not covered here.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Docker (with OCI and sandbox providers)",
+      "path": "technologies/docker.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#docker-with-oci-and-sandbox-providers"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/moby/moby"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://github.com/opencontainers/image-spec"
+        },
+        {
+          "id": "ref-3",
+          "url": "https://github.com/devcontainers/spec"
+        },
+        {
+          "id": "ref-4",
+          "url": "https://docs.docker.com/subscription/desktop-license/"
+        },
+        {
+          "id": "ref-5",
+          "url": "https://opencontainers.org/about/overview/"
+        }
+      ],
+      "summary": "Containers. Docker Engine's open source is the Moby project. The OCI image spec sets the image format, and Dev Containers sets how a container becomes a dev environment.",
+      "types": [
+        "runtime"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "in-use",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "deployment",
+          "reason": "The source reports BrainDrive running in Docker.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        },
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "untrusted-code",
+          "reason": "Isolation for third-party code still needs testing.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "tools-connections"
+      ],
+      "id": "docker-mcp-gateway",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "MIT ([repo](https://github.com/docker/mcp-gateway)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Docker MCP Gateway",
+      "path": "technologies/docker-mcp-gateway.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#docker-mcp-gateway"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/docker/mcp-gateway"
+        }
+      ],
+      "summary": "An open-source gateway that runs MCP servers as containers behind one endpoint, with per-profile tool lists and call tracing. Rate limiting and audit are not confirmed.",
+      "types": [
+        "tool"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "tools-connections",
+          "reason": "A candidate for the internet-facing Gateway. It is built around containers, which adds weight for a single-owner install. To evaluate before building. Building blocks 12, 13. [repo](https://github.com/docker/mcp-gateway)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "agent-frameworks",
+        "scheduling-workflows"
+      ],
+      "id": "durable-harness-vercel-labs",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache 2.0 ([repo](https://github.com/vercel-labs/durable-harness)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "durable-harness (Vercel Labs)",
+      "path": "technologies/durable-harness-vercel-labs.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#durable-harness-vercel-labs"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/vercel-labs/durable-harness"
+        }
+      ],
+      "summary": "A Vercel Labs harness that logs every model and tool step so a hosted agent can resume. Claude Code and Codex always run in Vercel Sandbox.",
+      "types": [
+        "library"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "agent-frameworks",
+          "reason": "Resume after a crash for hosted agents. Building block 7. [repo](https://github.com/vercel-labs/durable-harness)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "agent-frameworks"
+      ],
+      "id": "eve",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache 2.0 ([repo](https://github.com/vercel/eve)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Eve",
+      "path": "technologies/eve.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#eve"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/vercel/eve"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/agent-frameworks.md"
+        }
+      ],
+      "summary": "Vercel's filesystem-first agent framework in TypeScript. It is beta, and its docs warn APIs can change before general availability. It runs on Vercel or as a self-hosted Node server.",
+      "types": [
+        "framework"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy",
+            "comparison"
+          ],
+          "id": "agent-frameworks",
+          "reason": "The first candidate to evaluate for the Phase 5 specialist, behind the PAA task and tool boundary, covering instructions, tools, skills, approvals, schedules and channels. It does not replace BrainDrive's main loop: Your Agent stays the manager. The spike validates it. Specialist model calls can go through AI SDK adapters. Building blocks 1, 2, 3, 5, 6, 7, 11, 17, 19. [repo](https://github.com/vercel/eve)",
+          "reconsider_when": null,
+          "research_status": "compared"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "payments-commerce"
+      ],
+      "id": "flexprice",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "AGPL-3.0, with a commercially licensed enterprise folder.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Flexprice",
+      "path": "technologies/flexprice.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#flexprice"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/flexprice/flexprice"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/billing.md"
+        }
+      ],
+      "summary": "Open-core usage, credit and hybrid pricing with real-time metering, wallets and credit grants.",
+      "types": [
+        "software"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "legacy",
+            "comparison"
+          ],
+          "id": "payments-commerce",
+          "reason": "Similar to Lago, with the same AGPL hosting tradeoff. Building block 14. [repo](https://github.com/flexprice/flexprice).",
+          "reconsider_when": null,
+          "research_status": "compared"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "agent-frameworks"
+      ],
+      "id": "fx-libfx-vercel-labs",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache 2.0 ([repo](https://github.com/vercel-labs/fx)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "fx / libfx (Vercel Labs)",
+      "path": "technologies/fx-libfx-vercel-labs.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#fx--libfx-vercel-labs"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/vercel-labs/fx"
+        }
+      ],
+      "summary": "A small embeddable coding agent from Vercel Labs, with a Zig CLI and libfx for JS/Wasm. It loads skills and MCP. It is v0.0.16 and the repo marks it \"Experimental. Use at your own risk.\"",
+      "types": [
+        "library"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "agent-frameworks",
+          "reason": "A light coding harness BrainDrive could embed for BrainDrive Code. Building blocks 1, 2, 3, 16. [repo](https://github.com/vercel-labs/fx)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "agent-frameworks"
+      ],
+      "id": "google-adk",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache 2.0 ([repo](https://github.com/google/adk-python)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Google ADK",
+      "path": "technologies/google-adk.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#google-adk"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/google/adk-python"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/agent-frameworks.md"
+        }
+      ],
+      "summary": "Google's Agent Development Kit. Its Skills support is experimental.",
+      "types": [
+        "framework"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "legacy",
+            "comparison"
+          ],
+          "id": "agent-frameworks",
+          "reason": "A fit for a Google service need with a saved approval path. Building blocks 1, 5, 7, 16. [repo](https://github.com/google/adk-python)",
+          "reconsider_when": null,
+          "research_status": "compared"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "tools-connections"
+      ],
+      "id": "ibm-contextforge",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache-2.0.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "IBM ContextForge",
+      "path": "technologies/ibm-contextforge.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#ibm-contextforge"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/IBM/mcp-context-forge"
+        }
+      ],
+      "summary": "An open-source MCP gateway platform with JWT, basic and SSO sign-in, rate limits, role-based access and a log viewer. It is heavy. Tool-level filtering is not confirmed.",
+      "types": [
+        "software"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "tools-connections",
+          "reason": "A heavy option for the internet-facing Gateway, only if agentgateway and Docker MCP Gateway do not fit. Building blocks 12, 13. [repo](https://github.com/IBM/mcp-context-forge)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "scheduling-workflows"
+      ],
+      "id": "icalendar-recurrence-rfc-5545",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Not confirmed for this RFC. IETF RFCs fall under the IETF Trust's legal provisions ([RFC page](https://www.rfc-editor.org/info/rfc5545)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "iCalendar recurrence (RFC 5545)",
+      "path": "technologies/icalendar-recurrence-rfc-5545.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#icalendar-recurrence-rfc-5545"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://www.rfc-editor.org/info/rfc5545"
+        }
+      ],
+      "summary": "The standard way to write repeat rules and time zones. It is a Proposed Standard from September 2009, updated by later RFCs.",
+      "types": [
+        "standard"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "scheduling-workflows",
+          "reason": "A portable schedule definition. Not an engine. Building block 10.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "permissions-security",
+        "discovery-distribution"
+      ],
+      "id": "in-toto",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Not confirmed.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "in-toto",
+      "path": "technologies/in-toto.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#in-toto"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/in-toto/attestation"
+        }
+      ],
+      "summary": "A standard envelope for signed claims about how software was built. SLSA provenance uses it. The page says it is still under development.",
+      "types": [
+        "specification"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "permissions-security",
+          "reason": "Defer until there is a public update channel or other publishers. See also [The Update Framework (TUF)](the-update-framework-tuf.md). Building block 13. [repo](https://github.com/in-toto/attestation)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "observability-evals"
+      ],
+      "id": "inspect-ai",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "MIT ([site](https://inspect.aisi.org.uk/), per Codex review 2026-11-07).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Inspect AI",
+      "path": "technologies/inspect-ai.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#inspect-ai"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://inspect.aisi.org.uk/"
+        }
+      ],
+      "summary": "A local evaluation framework with agent and tool evaluation, external coding-agent support, sandboxes, scorers and 200+ reusable evals (per Codex review 2026-11-07).",
+      "types": [
+        "framework"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "observability-evals",
+          "reason": "Repeatable evaluation of agents and tools, alongside Pydantic Evals. Building block 9. [site](https://inspect.aisi.org.uk/)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "interactive-apps"
+      ],
+      "id": "json-render-vercel-labs",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache 2.0 (confirmed 2026-11-09).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "json-render (Vercel Labs)",
+      "path": "technologies/json-render-vercel-labs.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#json-render-vercel-labs"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/vercel-labs/json-render"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://github.com/vercel-labs/json-render/tree/main/packages/shadcn"
+        },
+        {
+          "id": "ref-3",
+          "url": "https://json-render.dev/docs/data-binding"
+        },
+        {
+          "id": "ref-4",
+          "url": "https://infoq.com/news/2026/03/vercel-json-render"
+        }
+      ],
+      "summary": "A generative UI library: developers define approved parts and actions with Zod, and the model outputs JSON limited to them, streamed and drawn by a renderer. Checked 2026-11-09: version 0.22.0 (2026-11-04, pre-1.0, moving fast); about 19.5k stars. Renderers for React, Vue, Svelte, Solid and React Native, plus PDF, email, image and chat-card outputs. The shadcn/ui preset has 36 parts, including Card, Stack, Grid, Tabs, Accordion, Dialog, Drawer, Table, Badge, Alert, Progress and the usual inputs (Input, Textarea, Select, Checkbox, Radio, Switch, Slider); no chart, board, calendar or date picker, rich text editor or diff view. Data binds to state by JSON Pointer, with two-way binding for inputs; actions are declared in the catalog and handled in the host. A `@json-render/mcp` package is described as MCP Apps integration for Claude, ChatGPT, Cursor and VS Code (details unverified) ([repo](https://github.com/vercel-labs/json-render), [shadcn preset](https://github.com/vercel-labs/json-render/tree/main/packages/shadcn), [data binding](https://json-render.dev/docs/data-binding)).",
+      "types": [
+        "library"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "interactive-apps",
+          "reason": "An optional rendering choice that can be bundled inside a portable MCP App; it does not replace MCP Apps. The alternative to A2UI for screen-only apps, tested with the same app; we may use one, both or neither, to evaluate before 2b is sized. Built for one app's own catalog rather than across agents. Building block 17. [InfoQ write-up](https://infoq.com/news/2026/03/vercel-json-render)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "identity-authentication",
+        "permissions-security"
+      ],
+      "id": "just-secrets-vercel-labs",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "MIT ([repo](https://github.com/vercel-labs/just-secrets), per Codex review 2026-11-07).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "just-secrets (Vercel Labs)",
+      "path": "technologies/just-secrets-vercel-labs.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#just-secrets-vercel-labs"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/vercel-labs/just-secrets"
+        }
+      ],
+      "summary": "Native OS secret storage for Node on macOS, Windows and Linux (per Codex review 2026-11-07).",
+      "types": [
+        "tool"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "identity-authentication",
+          "reason": "Keychain storage inside the desktop broker; agents never receive raw values. Building block 4. [repo](https://github.com/vercel-labs/just-secrets)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "payments-commerce"
+      ],
+      "id": "kill-bill",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache 2.0.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Kill Bill",
+      "path": "technologies/kill-bill.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#kill-bill"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/killbill/killbill"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/billing.md"
+        }
+      ],
+      "summary": "Open subscription billing and payments platform, in production since 2010, with usage metering, invoicing, credits, tax and dunning.",
+      "types": [
+        "software"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "legacy",
+            "comparison"
+          ],
+          "id": "payments-commerce",
+          "reason": "A mature open option; prepaid drawdown is not confirmed. Building block 14. [repo](https://github.com/killbill/killbill).",
+          "reconsider_when": null,
+          "research_status": "compared"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "payments-commerce"
+      ],
+      "id": "lago",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "AGPL-3.0 for the platform; SDKs and MCP server are MIT. Fine if only BrainDrive hosts it, a poor fit to ship inside owner installs.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Lago",
+      "path": "technologies/lago.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#lago"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/getlago/lago"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://getlago.com/pricing"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/billing.md"
+        }
+      ],
+      "summary": "Open usage-based billing with metering, subscriptions, invoices, wallets and prepaid credits. Active, about weekly releases.",
+      "types": [
+        "software"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy",
+            "comparison"
+          ],
+          "id": "payments-commerce",
+          "reason": "The fuller open option, but its real-time wallet balance, the piece our spec needs, is a paid Premium feature. Building block 14. [repo](https://github.com/getlago/lago).",
+          "reconsider_when": null,
+          "research_status": "compared"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "agent-frameworks",
+        "scheduling-workflows"
+      ],
+      "id": "langgraph",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "The framework is MIT; the managed platform has separate terms ([repo](https://github.com/langchain-ai/langgraph)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "LangGraph",
+      "path": "technologies/langgraph.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#langgraph"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/langchain-ai/langgraph"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/agent-frameworks.md"
+        }
+      ],
+      "summary": "A graph and checkpoint runtime from the LangChain family for building agents.",
+      "types": [
+        "framework",
+        "runtime"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "legacy",
+            "comparison"
+          ],
+          "id": "agent-frameworks",
+          "reason": "First reserve, for durable branching or editable workflow state. Building blocks 1, 7. [repo](https://github.com/langchain-ai/langgraph)",
+          "reconsider_when": null,
+          "research_status": "compared"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "ai-communication",
+        "payments-commerce"
+      ],
+      "id": "machine-payments-protocol-mpp",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Not confirmed.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Machine Payments Protocol (MPP)",
+      "path": "technologies/machine-payments-protocol-mpp.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#machine-payments-protocol-mpp"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://mpp.dev/overview"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://datatracker.ietf.org/doc/draft-httpauth-payment/"
+        }
+      ],
+      "summary": "An open protocol that lets software pay for something inside the same web request: the server answers \"payment required\" with a price, the buyer pays and asks again, and the server returns the result with a receipt. It covers cards, stablecoins and Bitcoin Lightning, can run a tab for many small payments, and has a binding for MCP tool calls. It states it is compatible with x402. The core spec is an internet standards draft. Read from the project's own pages on 2026-11-11; fees, version and date are not stated there.",
+      "types": [
+        "protocol"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "ai-communication",
+          "reason": "A candidate, beside x402 and the agent-checkout protocols, for Your Agent paying an outside service per use, once spending limits and owner approval exist. Also one possible answer to how other creators are paid for apps. Not for Pro packages, where ordinary Stripe checkout is simpler. Building block 14. [overview](https://mpp.dev/overview), [draft spec](https://datatracker.ietf.org/doc/draft-httpauth-payment/)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "agent-frameworks"
+      ],
+      "id": "mastra",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache-2.0 core; enterprise directories use a separate license ([repo](https://github.com/mastra-ai/mastra), per Codex review 2026-11-07).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Mastra",
+      "path": "technologies/mastra.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#mastra"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/mastra-ai/mastra"
+        }
+      ],
+      "summary": "A TypeScript agent and workflow framework that runs as an ordinary Node application (per Codex review 2026-11-07).",
+      "types": [
+        "framework"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "agent-frameworks",
+          "reason": "An adapter candidate beside Eve and PydanticAI behind the Agent Loop. Building block 1. [repo](https://github.com/mastra-ai/mastra)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "tools-connections",
+        "governance"
+      ],
+      "id": "mcp",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "New code and spec contributions are Apache 2.0 and docs are CC-BY-4.0. Older contributions whose authors have not agreed to relicense remain MIT ([repo](https://github.com/modelcontextprotocol/modelcontextprotocol)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "MCP (Model Context Protocol)",
+      "path": "technologies/mcp.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#mcp-model-context-protocol"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/modelcontextprotocol/modelcontextprotocol"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/blog/content/posts/2025-12-09-mcp-joins-agentic-ai-foundation.md"
+        },
+        {
+          "id": "ref-3",
+          "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/GOVERNANCE.md"
+        }
+      ],
+      "summary": "The open protocol for connecting tools and context to agents. The pack cites spec version 2026-07-28.",
+      "types": [
+        "protocol"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "unknown",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "tools-connections",
+          "reason": "One interface that agents and apps share. A remote MCP server in `mcp.json` is the agent interface. Building blocks 2, 4, 11.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "interactive-apps"
+      ],
+      "id": "mcp-apps",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Same transition as MCP: new contributions Apache 2.0, older ones still MIT, so check the exact revision ([repo](https://github.com/modelcontextprotocol/ext-apps)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "MCP Apps",
+      "path": "technologies/mcp-apps.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#mcp-apps"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/modelcontextprotocol/ext-apps"
+        }
+      ],
+      "summary": "An MCP extension for interactive UI from a tool. Its latest spec in the repo is dated 2026-01-26. The repo also ships the `@modelcontextprotocol/ext-apps` SDK, starter templates (React, Vue, Svelte, Preact, Solid, plain JavaScript) and a `create-mcp-app` scaffolder.",
+      "types": [
+        "specification"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "unknown",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "interactive-apps",
+          "reason": "The portable app-experience foundation: the same app can run in compatible hosts without a rebuild. It carries the app (screen and tools), not the place it runs and not the host's intelligence, so the host must supply a model and differences are recorded. Its SDK and templates are how apps with their own code are written. The two-host test is the 2a exit gate: the Goals and Plan board in BrainDrive and Claude Desktop (local, added by manual config, no Gateway). Cloud hosts need the Gateway, a separate line, reached by a secure tunnel or hosted path (no tunnel product is chosen). Claude Desktop reaches a local MCP server through a desktop extension (an `.mcpb` bundle, maker and license to confirm) or a manual `claude_desktop_config.json` entry; Anthropic's pages disagree on whether the extension directory is deprecated, so the 2b setup guide re-checks it. An app the owner already uses elsewhere (an app from elsewhere, Phase 3) can be connected by its address. 2a blocks every outside address; declared-address approval arrives in Phase 3, with apps from elsewhere. Building blocks 2, 17, 19. [repo](https://github.com/modelcontextprotocol/ext-apps)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "tools-connections",
+        "identity-authentication",
+        "permissions-security"
+      ],
+      "id": "mcp-authorization",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Same as the MCP spec: Apache 2.0 for new contributions, MIT for older ones ([repo](https://github.com/modelcontextprotocol/modelcontextprotocol)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "MCP authorization",
+      "path": "technologies/mcp-authorization.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#mcp-authorization"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/modelcontextprotocol/modelcontextprotocol"
+        }
+      ],
+      "summary": "The part of the MCP spec that covers how a client signs in to a remote MCP server.",
+      "types": [
+        "specification"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "tools-connections",
+          "reason": "Sign-in flow for remote MCP servers. Two ways a server can accept a new client such as BrainDrive without review are DCR (dynamic client registration) and CIMD (client ID metadata documents); not every server turns them on, and BrainDrive should support CIMD as a client for Phase 3 sign-in to apps from elsewhere. Phase 2 use: The per-host grant and the Gateway's access grants. The current spec (2026-07-28) has remote servers publish protected resource metadata (RFC 9728), use OAuth 2.1 with PKCE, bind each token to one server with resource indicators (RFC 8707), and register hosts with Client ID Metadata Documents. The spec says local stdio servers should not use it, so a per-host grant for a local server is our own design. Building blocks 2, 4, 12.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "memory-storage",
+        "tools-connections"
+      ],
+      "id": "mcp-reference-servers-filesystem-and-git",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache-2.0 for new code, MIT for older code ([repo](https://github.com/modelcontextprotocol/servers)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "MCP reference servers (Filesystem and Git)",
+      "path": "technologies/mcp-reference-servers-filesystem-and-git.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#mcp-reference-servers-filesystem-and-git"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/modelcontextprotocol/servers"
+        }
+      ],
+      "summary": "Two official example servers. Filesystem reads, lists, searches by file name, writes and edits files, with allowed folders, a `--read-only` flag and an edit preview (`dryRun`). Git has 14 tools such as status, diff, commit and log. Neither has per-file restore, and Filesystem has no content search.",
+      "types": [
+        "tool"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "memory-storage",
+          "reason": "Tool shapes to borrow for the Memory-tools server: folder limits, edit with preview, read-only mode and history tools. We copy the design, not the servers. Building blocks 2, 17. [repo](https://github.com/modelcontextprotocol/servers)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "discovery-distribution"
+      ],
+      "id": "mcp-registry-and-tool-listing-standards",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "MCP Registry: the same Apache 2.0 and MIT transition as MCP ([repo](https://github.com/modelcontextprotocol/registry)). The other listing standards: not confirmed, since the entry does not name them.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "MCP Registry and tool listing standards",
+      "path": "technologies/mcp-registry-and-tool-listing-standards.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#mcp-registry-and-tool-listing-standards"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/modelcontextprotocol/registry"
+        }
+      ],
+      "summary": "The official registry for MCP servers, plus the other open formats for listing tools. The registry launched in preview in September 2025 and its API has been frozen at v0.1.",
+      "types": [
+        "software"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "discovery-distribution",
+          "reason": "What a store needs for discovery already exists. Phase 2 note: the registry is in preview, proves who owns a namespace, hands code scanning to npm, PyPI and Docker Hub, and does no signing or checksums itself. It lists public servers only, so it does not check a screen's integrity. Building blocks 15, 2.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "tools-connections"
+      ],
+      "id": "mcp-sdks-typescript-and-python",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "To confirm before use.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "MCP SDKs (TypeScript and Python)",
+      "path": "technologies/mcp-sdks-typescript-and-python.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#mcp-sdks-typescript-and-python"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://modelcontextprotocol.io/docs/sdk"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk"
+        },
+        {
+          "id": "ref-3",
+          "url": "https://github.com/modelcontextprotocol/python-sdk"
+        }
+      ],
+      "summary": "The official software kits for building MCP servers. Tier 1 SDKs include TypeScript and Python. The latest releases read were TypeScript v2.4.0 (2026-10-23) and Python v2.3.0 (2026-10-02).",
+      "types": [
+        "library"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "tools-connections",
+          "reason": "The base for the Memory-tools server. BrainDrive's first-party Memory MCP service on `dev` is already built on the official SDK, and Phase 2 extends it; no outside server fits better. Building blocks 2, 17. [SDK list](https://modelcontextprotocol.io/docs/sdk)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "scheduling-workflows"
+      ],
+      "id": "mcp-tasks-extension",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "MCP and Agentic AI Foundation specification licensing (not independently verified) ([spec](https://tasks.extensions.modelcontextprotocol.io/)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "MCP Tasks extension",
+      "path": "technologies/mcp-tasks-extension.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#mcp-tasks-extension"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://tasks.extensions.modelcontextprotocol.io/"
+        }
+      ],
+      "summary": "A stable 2026-07-28 MCP extension for durable task handles, progress, cancellation and later result retrieval (per Codex review 2026-11-07). Per the 2026-11-08 guide it is a task handle protocol, not a durable execution engine.",
+      "types": [
+        "specification"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "scheduling-workflows",
+          "reason": "Long jobs that outlive one call while Your Agent stays the only caller, with no peer agent calls. Capability negotiation and persistent task storage still need our own work. Building blocks 7, 11. [spec](https://tasks.extensions.modelcontextprotocol.io/)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "interactive-apps"
+      ],
+      "id": "mcp-ui",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "To confirm before use.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "MCP-UI",
+      "path": "technologies/mcp-ui.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#mcp-ui"
+        }
+      ],
+      "summary": "An open-source kit for showing MCP UI resources in a host, which the MCP Apps documentation points to as a host-side option. Named in the (2026-11-09); not yet evaluated by us.",
+      "types": [
+        "library"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "interactive-apps",
+          "reason": "A possibly faster start on the hosting side of Phase 2 milestone 2a than building every host piece ourselves, as long as it stays close to the MCP Apps spec. Building block 17.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "skills-plugins",
+        "permissions-security",
+        "discovery-distribution"
+      ],
+      "id": "mcpb-signing-mcpb-bundles",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache-2.0 for new contributions, MIT for existing code.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "MCPB signing (.mcpb bundles)",
+      "path": "technologies/mcpb-signing-mcpb-bundles.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#mcpb-signing-mcpb-bundles"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/modelcontextprotocol/mcpb/blob/main/CLI.md"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://github.com/modelcontextprotocol/mcpb/blob/main/MANIFEST.md"
+        },
+        {
+          "id": "ref-3",
+          "url": "https://github.com/modelcontextprotocol/mcpb"
+        }
+      ],
+      "summary": "A zip bundle with a manifest, used for desktop extensions. `mcpb sign` adds a PKCS#7 signature (needs an X.509 certificate and key). `mcpb verify` reports validity, issuer and a self-signed warning. The docs do not say which signers to trust, and the manifest has no checksum or signing fields.",
+      "types": [
+        "specification"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "skills-plugins",
+          "reason": "A ready package format and signing tool for shared packages. The trust policy stays ours: show the owner a plain-language permission review at install, and treat a self-signed bundle as an unverified publisher. Building blocks 13, 15. [CLI](https://github.com/modelcontextprotocol/mcpb/blob/main/CLI.md), [manifest](https://github.com/modelcontextprotocol/mcpb/blob/main/MANIFEST.md)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "payments-commerce"
+      ],
+      "id": "metronome",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Proprietary. Pricing not confirmed; sales-gated.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Metronome (Stripe usage-based billing)",
+      "path": "technologies/metronome.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#metronome-stripe-usage-based-billing"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://docs.stripe.com/billing/subscriptions/usage-based/compare-metronome"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/billing.md"
+        }
+      ],
+      "summary": "Stripe's real-time usage billing: prepaid drawdown, dimensional pricing and LLM token billing (public preview).",
+      "types": [
+        "commercial-service"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy",
+            "comparison"
+          ],
+          "id": "payments-commerce",
+          "reason": "The Stripe-native way to get real-time credit drawdown and token billing with a markup. Building block 14.",
+          "reconsider_when": null,
+          "research_status": "compared"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "sandboxes-execution",
+        "hosting-deployment"
+      ],
+      "id": "microsandbox",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache 2.0 ([repo](https://github.com/superradcompany/microsandbox)). The cloud service is a paid proprietary service.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "microsandbox",
+      "path": "technologies/microsandbox.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#microsandbox"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/superradcompany/microsandbox"
+        }
+      ],
+      "summary": "A microVM sandbox (8k stars) that Eve supports for self-hosting. It needs KVM, so a dedicated server is safe and a cloud VPS is unverified. The cloud service is in private beta at $49 to $299 a month.",
+      "types": [
+        "runtime"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "sandboxes-execution",
+          "reason": "A self-host sandbox for per-session isolation, and a self-hosted option for packaged apps with code of their own. Screen-only apps and apps from elsewhere do not need it. Building block 3. [repo](https://github.com/superradcompany/microsandbox)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "agent-frameworks"
+      ],
+      "id": "microsoft-agent-framework",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "MIT ([repo](https://github.com/microsoft/agent-framework)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Microsoft Agent Framework",
+      "path": "technologies/microsoft-agent-framework.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#microsoft-agent-framework"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/microsoft/agent-framework"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/agent-frameworks.md"
+        }
+      ],
+      "summary": "Microsoft's agent framework for Python and.NET. Its Python self-hosting packages are prerelease.",
+      "types": [
+        "framework"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "legacy",
+            "comparison"
+          ],
+          "id": "agent-frameworks",
+          "reason": "A fit if BrainDrive hits a.NET or Microsoft integration need. Building blocks 1, 7, 11, 17. [repo](https://github.com/microsoft/agent-framework)",
+          "reconsider_when": null,
+          "research_status": "compared"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "tools-connections",
+        "identity-authentication"
+      ],
+      "id": "nango",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Elastic License 2.0, which bars offering a hosted service built on much of its function. Gated on a license review for hosting ([repo](https://github.com/NangoHQ/nango)). Nango Cloud is a paid service.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Nango",
+      "path": "technologies/nango.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#nango"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/NangoHQ/nango"
+        }
+      ],
+      "summary": "A connection manager for OAuth and API keys. Free self-hosting has fewer features than Nango Cloud.",
+      "types": [
+        "commercial-service",
+        "software"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "tools-connections",
+          "reason": "Handles refresh and credential storage for connections. It is the self-hostable comparison for the Connections service token backend, against Vercel Connect. Per the 2026-11-08 guide, check edition, licensing, deployment, registered-app coverage and independent owner access before relying on it. Building block 4. [repo](https://github.com/NangoHQ/nango)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "ai-communication"
+      ],
+      "id": "nostr",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "The NIPs are public domain ([NIPs README](https://github.com/nostr-protocol/nips), read 2026-11-09). Licenses of client and relay software vary and were not rechecked.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Nostr",
+      "path": "technologies/nostr.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#nostr"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/nostr-protocol/nips/blob/master/98.md"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://github.com/nostr-protocol/nips"
+        }
+      ],
+      "summary": "An open protocol where an owner's identity is a cryptographic key pair and messages are signed. Its optional specs (NIPs) include signed HTTP authentication (NIP-98) and signer interfaces (NIP-07, NIP-46).",
+      "types": [
+        "protocol"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "ai-communication",
+          "reason": "An optional owner-identity candidate behind PAA Auth. It is not mandatory. It does not replace OAuth, delegated grants or account recovery, and key rotation and lost-device recovery need their own design. Specialists never get the owner's private key. Building block 12. [NIP-98](https://github.com/nostr-protocol/nips/blob/master/98.md)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "permissions-security",
+        "discovery-distribution"
+      ],
+      "id": "npm-package-provenance",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "To confirm before use.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "npm package provenance",
+      "path": "technologies/npm-package-provenance.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#npm-package-provenance"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://docs.npmjs.com/generating-provenance-statements"
+        }
+      ],
+      "summary": "A feature of `npm publish --provenance`, run from GitHub Actions or GitLab CI (npm CLI 9.5.0 or later, public `repository` field). Entries go to a public log. Anyone can check with `npm audit signatures`.",
+      "types": [
+        "tool"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "permissions-security",
+          "reason": "Shows where any npm package we publish was built. Building block 13. [docs](https://docs.npmjs.com/generating-provenance-statements)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "identity-authentication"
+      ],
+      "id": "oauth-for-native-apps-rfc-8252",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "An IETF RFC. Copyright is held by the IETF Trust and the authors under the IETF legal provisions (RFC 9700 uses the same terms; this page not rechecked for 8252).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "OAuth for native apps (RFC 8252)",
+      "path": "technologies/oauth-for-native-apps-rfc-8252.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#oauth-for-native-apps-rfc-8252"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://www.rfc-editor.org/info/rfc8252"
+        }
+      ],
+      "summary": "The IETF best-practice guide (BCP 212) for OAuth 2.0 in native apps: use the system browser, not an embedded view, and redirect back to the app.",
+      "types": [
+        "standard"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "unknown",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "identity-authentication",
+          "reason": "Guidance the broker follows for desktop installs. A desktop install cannot protect a shared confidential secret, so none ships in it. The guide treats this and RFC 9700 as required guidance. Provider requirements are still checked case by case. Building blocks 4, 12. [RFC page](https://www.rfc-editor.org/info/rfc8252)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "identity-authentication",
+        "permissions-security"
+      ],
+      "id": "oauth-rich-authorization-requests-rfc-9396-and-token-exchange-rfc-8693",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "IETF Trust and BCP 78; extracted code Revised BSD ([RFC 9396](https://datatracker.ietf.org/doc/html/rfc9396), [RFC 8693](https://datatracker.ietf.org/doc/rfc8693/), per Codex review 2026-11-07).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "OAuth Rich Authorization Requests (RFC 9396) and Token Exchange (RFC 8693)",
+      "path": "technologies/oauth-rich-authorization-requests-rfc-9396-and-token-exchange-rfc-8693.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#oauth-rich-authorization-requests-rfc-9396-and-token-exchange-rfc-8693"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://datatracker.ietf.org/doc/html/rfc9396"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://datatracker.ietf.org/doc/rfc8693/"
+        }
+      ],
+      "summary": "Two IETF standards. RFC 9396 adds structured `authorization_details` for fine-grained actions, resources and amounts. RFC 8693 lets a holder exchange a credential for a narrower, short-lived delegated token (per Codex review 2026-11-07).",
+      "types": [
+        "standard"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "identity-authentication",
+          "reason": "RFC 9396 maps to approval cards and broker policy; RFC 8693 fits only when the broker does the exchange and the service call, so tokens never reach agents. Building blocks 4, 6. [RFC 9396](https://datatracker.ietf.org/doc/html/rfc9396), [RFC 8693](https://datatracker.ietf.org/doc/rfc8693/)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "identity-authentication",
+        "permissions-security"
+      ],
+      "id": "oauth-security-best-practice-rfc-9700",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "An IETF RFC. Copyright is held by the IETF Trust and the authors under the IETF legal provisions, and code parts must carry the Revised BSD License text ([RFC page](https://www.rfc-editor.org/info/rfc9700)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "OAuth security best practice (RFC 9700)",
+      "path": "technologies/oauth-security-best-practice-rfc-9700.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#oauth-security-best-practice-rfc-9700"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://www.rfc-editor.org/info/rfc9700"
+        }
+      ],
+      "summary": "The IETF best-practice guide for OAuth 2.0 security, published as BCP 240.",
+      "types": [
+        "standard"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "unknown",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "identity-authentication",
+          "reason": "Guidance the broker follows: safe flows for connections, with no confidential shared secret in desktop installs. Tokens are tied to the client and machine, so they do not move with an agent. Building blocks 4, 12.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "identity-authentication"
+      ],
+      "id": "oidc-openid-connect",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Not confirmed. The pages read did not show a license or IPR notice ([spec](https://openid.net/specs/openid-connect-core-1_0.html)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "OIDC (OpenID Connect)",
+      "path": "technologies/oidc-openid-connect.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#oidc-openid-connect"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://openid.net/developers/how-connect-works/"
+        }
+      ],
+      "summary": "The standard for signing users in. It proves who a user is, not what an agent may do. Core 1.0 is Final (errata set 2, December 2023).",
+      "types": [
+        "standard"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "identity-authentication",
+          "reason": "User sign-in for a hosted service. Building block 12.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "memory-storage"
+      ],
+      "id": "okf-open-knowledge-format",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Not confirmed. No official repo link was recorded in the pack, so it was not looked up.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "OKF (Open Knowledge Format)",
+      "path": "technologies/okf-open-knowledge-format.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#okf-open-knowledge-format"
+        }
+      ],
+      "summary": "A knowledge format. The repo was created 2026-08-11 and had 6 commits, no tags and 49 open issues when spot-checked on 2026-10-31. Nothing outside Google reads it.",
+      "types": [
+        "specification"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "set-aside",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "memory-storage",
+          "reason": "Could carry Expert know-how and owner memory for download and import. Building blocks 5, 16.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "hosting-deployment"
+      ],
+      "id": "omnara",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache 2.0 ([repo](https://github.com/omnara-ai/omnara)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Omnara",
+      "path": "technologies/omnara.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#omnara"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/omnara-ai/omnara"
+        }
+      ],
+      "summary": "An open-source agent control plane and self-hostable alternative to Claude Managed Agents. It has 4 core contributors and 2.8k stars, and pivoted on 2026-08-05, so it is young in this form.",
+      "types": [
+        "commercial-service"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "hosting-deployment",
+          "reason": "The self-host co-candidate with Eve, with a thin adapter close to the Claude Managed Agents API. Building blocks 1, 7, 13. [repo](https://github.com/omnara-ai/omnara)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "agent-frameworks",
+        "ai-communication"
+      ],
+      "id": "open-agent-spec-oracle",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache 2.0 ([repo](https://github.com/oracle/agent-spec)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Open Agent Spec (Oracle)",
+      "path": "technologies/open-agent-spec-oracle.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#open-agent-spec-oracle"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/oracle/agent-spec"
+        }
+      ],
+      "summary": "Oracle's declarative format for agents and flows, with a Python implementation (PyAgentSpec) and adapters such as LangGraph and AutoGen loaders. Oracle calls it experimental.",
+      "types": [
+        "specification"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "unknown",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "agent-frameworks",
+          "reason": "An export format other tools can read. Building block 16. [repo](https://github.com/oracle/agent-spec)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "agent-frameworks"
+      ],
+      "id": "open-agents-vercel",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "MIT ([repo](https://github.com/vercel-labs/open-agents)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Open Agents (Vercel)",
+      "path": "technologies/open-agents-vercel.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#open-agents-vercel"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/vercel-labs/open-agents"
+        }
+      ],
+      "summary": "A Vercel reference app, meant to be forked, for background coding agents.",
+      "types": [
+        "tool"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "agent-frameworks",
+          "reason": "Shows how to keep the control plane apart from the sandbox. Building blocks 1, 3, 11. [repo](https://github.com/vercel-labs/open-agents)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "agent-frameworks",
+        "sandboxes-execution"
+      ],
+      "id": "openai-agents",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "The Python SDK is MIT ([repo](https://github.com/openai/openai-agents-python)). The hosted OpenAI API is a proprietary service.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "OpenAI Agents API and SDK",
+      "path": "technologies/openai-agents.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#openai-agents-api-and-sdk"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/openai/openai-agents-python"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/agent-frameworks.md"
+        }
+      ],
+      "summary": "OpenAI's agent SDK. No hosted managed-agent runtime was found as of the landscape. Its sandbox agents hand off to other providers (Blaxel, Cloudflare, Daytona, E2B, Modal, Runloop, Vercel), and a Temporal extension adds durability.",
+      "types": [
+        "framework"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "legacy",
+            "comparison"
+          ],
+          "id": "agent-frameworks",
+          "reason": "A possible worker loop or sandbox route. Building blocks 1, 3, 7. [repo](https://github.com/openai/openai-agents-python)",
+          "reconsider_when": null,
+          "research_status": "compared"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "agent-frameworks"
+      ],
+      "id": "opencode",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "MIT ([site](https://opencode.ai)). Resale terms not checked.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "OpenCode",
+      "path": "technologies/opencode.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#opencode"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/anomalyco/opencode"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://opencode.ai"
+        }
+      ],
+      "summary": "A coding agent (202k stars) with an `opencode serve` HTTP API and a TypeScript SDK. Headless permission prompts hang unless run with `--auto`.",
+      "types": [
+        "tool"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "agent-frameworks",
+          "reason": "The best open fit for an HTTP coding hand, and the managed builder's engine. No sandbox of its own. Building blocks 1, 2, 3. [repo](https://github.com/anomalyco/opencode)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "agent-frameworks"
+      ],
+      "id": "openhands",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "MIT ([repo](https://github.com/OpenHands/OpenHands)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "OpenHands",
+      "path": "technologies/openhands.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#openhands"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/OpenHands/OpenHands"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://openhands.dev"
+        }
+      ],
+      "summary": "A coding agent platform (85k stars) with a Python server and a built-in Docker sandbox.",
+      "types": [
+        "framework"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "agent-frameworks",
+          "reason": "Best open option with a sandbox included, and the managed builder's fallback engine. Building blocks 1, 3. [repo](https://github.com/OpenHands/OpenHands)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "payments-commerce"
+      ],
+      "id": "openmeter",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache 2.0.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "OpenMeter",
+      "path": "technologies/openmeter.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#openmeter"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/openmeterio/openmeter"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://openmeter.io"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/billing.md"
+        }
+      ],
+      "summary": "Open metering and billing for AI and API products: usage events, per-customer totals, credit balances and invoices. Beta.",
+      "types": [
+        "software"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy",
+            "comparison"
+          ],
+          "id": "payments-commerce",
+          "reason": "An open metering and credit layer on top of Stripe, if a spike shows it meets the reservation rules. Building block 14. [repo](https://github.com/openmeterio/openmeter).",
+          "reconsider_when": null,
+          "research_status": "compared"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "observability-evals"
+      ],
+      "id": "opentelemetry",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "The spec and the semantic conventions repos are Apache 2.0 ([spec](https://github.com/open-telemetry/opentelemetry-specification), [conventions](https://github.com/open-telemetry/semantic-conventions)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "OpenTelemetry",
+      "path": "technologies/opentelemetry.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#opentelemetry"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/open-telemetry/opentelemetry-specification"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://github.com/open-telemetry/semantic-conventions"
+        },
+        {
+          "id": "ref-3",
+          "url": "https://www.cncf.io/projects/opentelemetry/"
+        }
+      ],
+      "summary": "The shared trace format. Both PydanticAI and Strands emit it, and GenAI conventions now live in a separate official repo.",
+      "types": [
+        "standard"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "observability-evals",
+          "reason": "Execution evidence for owners. Phase 2 use: its GenAI and MCP conventions give field names for the activity record, such as the `execute_tool` span (`gen_ai.tool.name`, `gen_ai.tool.call.id`, `error.type`) and spans named like `tools/call <tool>`. They are still marked Development, so names may change; pin them in one file. Tool arguments and results are opt-in because they may hold sensitive information, so leave them out by default. Building block 8. [spec repo](https://github.com/open-telemetry/opentelemetry-specification)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "payments-commerce"
+      ],
+      "id": "paddle-and-lemon-squeezy",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Proprietary.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Paddle and Lemon Squeezy",
+      "path": "technologies/paddle-and-lemon-squeezy.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#paddle-and-lemon-squeezy"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/billing.md"
+        }
+      ],
+      "summary": "Merchants of record that collect tax and sell on your behalf.",
+      "types": [
+        "commercial-service"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "set-aside",
+          "evidence": [
+            "legacy",
+            "comparison"
+          ],
+          "id": "direct-selling",
+          "reason": "BrainDrive wants to remain the seller.",
+          "reconsider_when": "Revisit if outsourcing merchant-of-record duties becomes desirable.",
+          "research_status": "compared"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "payments-commerce"
+      ],
+      "id": "polar",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache 2.0 repo; self-hosting not confirmed.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Polar",
+      "path": "technologies/polar.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#polar"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://polar.sh/docs/documentation/polar-as-merchant-of-record/fees"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/billing.md"
+        }
+      ],
+      "summary": "A billing platform and merchant of record for AI products: it sells on your behalf and bills tokens, runs and credits.",
+      "types": [
+        "commercial-service",
+        "software"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "set-aside",
+          "evidence": [
+            "legacy",
+            "comparison"
+          ],
+          "id": "direct-selling",
+          "reason": "BrainDrive wants to remain the seller.",
+          "reconsider_when": "Revisit if outsourcing merchant-of-record duties becomes desirable.",
+          "research_status": "compared"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "observability-evals"
+      ],
+      "id": "pydantic-evals",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "MIT, as part of the pydantic-ai repo ([repo](https://github.com/pydantic/pydantic-ai)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Pydantic Evals",
+      "path": "technologies/pydantic-evals.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#pydantic-evals"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/pydantic/pydantic-ai/tree/main/pydantic_evals"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://github.com/pydantic/pydantic-ai"
+        }
+      ],
+      "summary": "A Python test and grading library, separate from the PydanticAI core.",
+      "types": [
+        "framework"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "observability-evals",
+          "reason": "Repeatable behavior tests across framework adapters. Building block 9. [repo folder](https://github.com/pydantic/pydantic-ai/tree/main/pydantic_evals)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "agent-frameworks"
+      ],
+      "id": "pydanticai",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "MIT ([repo](https://github.com/pydantic/pydantic-ai)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "PydanticAI",
+      "path": "technologies/pydanticai.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#pydanticai"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/pydantic/pydantic-ai"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/agent-frameworks.md"
+        }
+      ],
+      "summary": "A Python-only agent framework. It ships almost daily, and V2 came nine months after V1.",
+      "types": [
+        "framework"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy",
+            "comparison"
+          ],
+          "id": "agent-frameworks",
+          "reason": "An alternative to Eve (the first specialist candidate to validate). The ChatGPT review ranked PydanticAI first, and it passed 27 of 29 checks on Oct 10, the two failures being the shared permission defect. Building blocks 1, 2, 3, 5, 6, 7, 9, 18. [repo](https://github.com/pydantic/pydantic-ai)",
+          "reconsider_when": null,
+          "research_status": "compared"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "permissions-security",
+        "discovery-distribution"
+      ],
+      "id": "sbom-formats-cyclonedx-and-spdx",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "CycloneDX: Apache-2.0. SPDX: to confirm before use.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "SBOM formats (CycloneDX and SPDX)",
+      "path": "technologies/sbom-formats-cyclonedx-and-spdx.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#sbom-formats-cyclonedx-and-spdx"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/CycloneDX/specification"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://spdx.dev/use/specifications/"
+        }
+      ],
+      "summary": "Two standard formats for listing what is inside a piece of software. CycloneDX 1.7 was released on 21 October 2025 and is standard ECMA-424. SPDX 3.0 is the other; its ISO/IEC 5962:2021 number covers SPDX 2.x, and is unverified for 3.0. Tools that generate them (such as Syft and cdxgen) were not researched.",
+      "types": [
+        "specification"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "permissions-security",
+          "reason": "A list of package contents to publish with each release. Pick one format. Building block 13. [CycloneDX](https://github.com/CycloneDX/specification), [SPDX](https://spdx.dev/use/specifications/)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "permissions-security",
+        "discovery-distribution"
+      ],
+      "id": "sigstore-cosign",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "To confirm before use.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Sigstore cosign",
+      "path": "technologies/sigstore-cosign.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#sigstore-cosign"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://docs.sigstore.dev/about/overview/"
+        }
+      ],
+      "summary": "A signing tool from the Sigstore project. Keyless signing ties a signature to a sign-in identity and records it in a public log (Fulcio and Rekor). Offline or private use is not covered on the page read.",
+      "types": [
+        "tool"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "permissions-security",
+          "reason": "Signing our own release files, with no keys to manage. The app could check the signature, or a pinned hash list, before it loads a built-in screen. Building block 13. [overview](https://docs.sigstore.dev/about/overview/)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "permissions-security",
+        "discovery-distribution"
+      ],
+      "id": "slsa",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Community Specification License 1.0.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "SLSA",
+      "path": "technologies/slsa.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#slsa"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://slsa.dev/spec/v1.1/"
+        }
+      ],
+      "summary": "A framework of build-security levels. The current version is 1.2; the v1.1 page is marked Retired. It is a checklist, not software.",
+      "types": [
+        "specification",
+        "framework"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "permissions-security",
+          "reason": "Use as a checklist for our release builds. Defer reaching specific levels until there is a public update channel or other publishers. Building block 13. [spec](https://slsa.dev/spec/v1.1/)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "memory-storage"
+      ],
+      "id": "sqlite",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Public domain ([about](https://sqlite.org/about.html), per Codex review 2026-11-07).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "SQLite",
+      "path": "technologies/sqlite.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#sqlite"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://sqlite.org/about.html"
+        }
+      ],
+      "summary": "A single-file, cross-platform database with ACID transactions and an enduring open format (per Codex review 2026-11-07).",
+      "types": [
+        "software"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "memory-storage",
+          "reason": "A default owner store for manifests, claims and indexes, with files staying canonical where appropriate. Building block 5. [about](https://sqlite.org/about.html)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "agent-frameworks"
+      ],
+      "id": "strands",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache 2.0 ([repo](https://github.com/strands-agents/harness-sdk)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Strands Agents (AWS)",
+      "path": "technologies/strands.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#strands-agents-aws"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/strands-agents/harness-sdk"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://strandsagents.com"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/agent-frameworks.md"
+        }
+      ],
+      "summary": "An agent framework with Python and TypeScript SDKs. The Harness is a separate 0.x product. The main repo is now named `strands-agents/harness-sdk`.",
+      "types": [
+        "framework"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy",
+            "comparison"
+          ],
+          "id": "agent-frameworks",
+          "reason": "The migration regression counterpart: run the same task on PydanticAI, then Strands, over the same owner folder. Building blocks 1, 2, 3, 5, 6, 7. [repo](https://github.com/strands-agents/harness-sdk)",
+          "reconsider_when": null,
+          "research_status": "compared"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "interactive-apps"
+      ],
+      "id": "streamdown",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache 2.0 (LICENSE file in the [repo](https://github.com/vercel/streamdown), read 2026-11-09).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Streamdown",
+      "path": "technologies/streamdown.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#streamdown"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/vercel/streamdown"
+        }
+      ],
+      "summary": "Vercel's drop-in replacement for react-markdown, built for streaming AI output.",
+      "types": [
+        "library"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "interactive-apps",
+          "reason": "A candidate renderer at the display layer, not mandatory (guide block 17). Chat markdown still loads nothing remote. Building block 17. [repo](https://github.com/vercel/streamdown)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "payments-commerce"
+      ],
+      "id": "stripe",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Proprietary hosted service; its SDKs are MIT ([stripe-node](https://github.com/stripe/stripe-node)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Stripe (payments, Billing, Meters and credit grants)",
+      "path": "technologies/stripe.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#stripe-payments-billing-meters-and-credit-grants"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/stripe/stripe-node"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://stripe.com/billing/pricing"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/billing.md"
+        }
+      ],
+      "summary": "Payments, subscriptions, tax, invoices, refunds and a customer portal, with Meters for usage and credit grants for prepaid credits. BrainDrive already takes payments through Stripe.",
+      "types": [
+        "commercial-service"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "in-use",
+          "evidence": [
+            "legacy",
+            "comparison"
+          ],
+          "id": "payments",
+          "reason": "The source reports BrainDrive taking payments through Stripe.",
+          "reconsider_when": null,
+          "research_status": "compared"
+        },
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy",
+            "comparison"
+          ],
+          "id": "billing",
+          "reason": "Covers money movement and managed hosting subscriptions. Its basic credit grants reconcile only at invoice time and let a customer go past their balance, so they do not meet the Billing spec's reserve-before-run rule on their own. Building block 14.",
+          "reconsider_when": "Verify reservation before execution.",
+          "research_status": "compared"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "hosting-deployment"
+      ],
+      "id": "tailscale-remote-access",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Proprietary service. The daemon and CLI are open source under BSD-3-Clause; some GUI apps are not open source, and the coordination server is not confirmed ([repo](https://github.com/tailscale/tailscale)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Tailscale remote access",
+      "path": "technologies/tailscale-remote-access.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#tailscale-remote-access"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/tailscale/tailscale"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://tailscale.com/pricing"
+        }
+      ],
+      "summary": "A private network tool. It shipped in BrainDrive in July 2026 (PR #254).",
+      "types": [
+        "commercial-service"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "unknown",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "hosting-deployment",
+          "reason": "Reach your own BrainDrive from anywhere before any hosting exists. Building blocks 13, 12. Phase 2 use: Tailscale Funnel could make the Gateway reachable from the internet, but it is in beta and has limits: only `*.ts.net` names, ports 443, 8443 and 10000, TLS only, fixed bandwidth limits that cannot be changed, and a `funnel` setting in the policy… [source ends here]",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "scheduling-workflows"
+      ],
+      "id": "temporal",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "The server is MIT; cloud terms are separate ([repo](https://github.com/temporalio/temporal)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Temporal",
+      "path": "technologies/temporal.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#temporal"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/temporalio/temporal"
+        }
+      ],
+      "summary": "A durable workflow engine. Temporal Schedules is its scheduling feature.",
+      "types": [
+        "runtime"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "scheduling-workflows",
+          "reason": "Lets long tasks and schedules survive crashes. Building blocks 7, 10. rows 6 and 10",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "permissions-security",
+        "discovery-distribution"
+      ],
+      "id": "the-update-framework-tuf",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Community Specification License; implementations such as Python TUF are Apache-2.0 ([spec](https://theupdateframework.github.io/specification/latest/), per Codex review 2026-11-07).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "The Update Framework (TUF)",
+      "path": "technologies/the-update-framework-tuf.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#the-update-framework-tuf"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://theupdateframework.github.io/specification/latest/"
+        }
+      ],
+      "summary": "A specification for securing software updates against rollback and repository compromise. The review gives the current spec as 1.0.37 (per Codex review 2026-11-07).",
+      "types": [
+        "tool"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "permissions-security",
+          "reason": "Securing desktop, plugin and self-host image updates. Phase 2 note: heavy to run, so defer it until there is a public update channel or other publishers. Building block 13. [spec](https://theupdateframework.github.io/specification/latest/)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "identity-authentication",
+        "permissions-security"
+      ],
+      "id": "token-revocation-rfc-7009-and-dpop-rfc-9449",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Open IETF standards, free to implement; software licenses depend on the library used.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Token revocation (RFC 7009) and DPoP (RFC 9449)",
+      "path": "technologies/token-revocation-rfc-7009-and-dpop-rfc-9449.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#token-revocation-rfc-7009-and-dpop-rfc-9449"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://datatracker.ietf.org/doc/html/rfc7009"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://datatracker.ietf.org/doc/html/rfc9449"
+        }
+      ],
+      "summary": "Two IETF standards for access tokens. RFC 7009 lets a client revoke a token. RFC 9449 (DPoP) ties a token to the client's key, with replay checks. The MCP spec does not require either, and DPoP is not in the listed MCP extensions.",
+      "types": [
+        "standard"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "identity-authentication",
+          "reason": "Revocation could back the Gateway's access grants, if the sign-in server offers the endpoint. DPoP is optional hardening. No host support for DPoP was found. Building block 12. [RFC 7009](https://datatracker.ietf.org/doc/html/rfc7009), [RFC 9449](https://datatracker.ietf.org/doc/html/rfc9449)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "payments-commerce"
+      ],
+      "id": "unibee",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "AGPL-3.0.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "UniBee",
+      "path": "technologies/unibee.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#unibee"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/billing.md"
+        }
+      ],
+      "summary": "Gateway-agnostic subscription billing with metering, invoicing and dunning.",
+      "types": [
+        "software"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "set-aside",
+          "evidence": [
+            "legacy",
+            "comparison"
+          ],
+          "id": "payments-commerce",
+          "reason": "Parked: little activity since 2026-01-06.",
+          "reconsider_when": null,
+          "research_status": "compared"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "models-inference",
+        "hosting-deployment"
+      ],
+      "id": "vercel-ai-gateway",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Proprietary hosted service ([docs](https://vercel.com/docs/ai-gateway)). SDK license not rechecked.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Vercel AI Gateway",
+      "path": "technologies/vercel-ai-gateway.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#vercel-ai-gateway"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://vercel.com/docs/ai-gateway"
+        }
+      ],
+      "summary": "Vercel's hosted service that routes model requests to many providers, with bring-your-own-key support ([docs](https://vercel.com/docs/ai-gateway)).",
+      "types": [
+        "commercial-service"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "models-inference",
+          "reason": "Optional hosted model routing for block 19. A local client can call it, but that does not make it self-hosted. It is not automatically better than BrainDrive's existing routes (BrainDrive Models, OpenRouter, Ollama). Never silently change provider, privacy or spending terms; local-only data never falls back to it. Its budgets are an extra guard, not the whole task allowance. Building blocks 19, 14. [docs](https://vercel.com/docs/ai-gateway)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "models-inference",
+        "agent-frameworks"
+      ],
+      "id": "vercel-ai-sdk-core-tool-and-model-primitives",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache 2.0 (LICENSE file in the [repo](https://github.com/vercel/ai), read 2026-11-09).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Vercel AI SDK (core tool and model primitives)",
+      "path": "technologies/vercel-ai-sdk-core-tool-and-model-primitives.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#vercel-ai-sdk-core-tool-and-model-primitives"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/vercel/ai"
+        }
+      ],
+      "summary": "Vercel's TypeScript toolkit for model calls, tools and agents, including an MCP client.",
+      "types": [
+        "library"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "models-inference",
+          "reason": "Per the 2026-11-08 guide, BrainDrive keeps its existing MCP and model support and extends adapters rather than adopting the AI SDK by default. A specialist (such as one built on Eve) may use it internally. Building blocks 1, 2, 19. [repo](https://github.com/vercel/ai)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "tools-connections",
+        "identity-authentication"
+      ],
+      "id": "vercel-connect",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Proprietary service. The SDK is Apache 2.0 per the Library notes (not rechecked).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Vercel Connect",
+      "path": "technologies/vercel-connect.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#vercel-connect"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://vercel.com/changelog/vercel-connect-ga"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://vercel.com/docs/connect"
+        },
+        {
+          "id": "ref-3",
+          "url": "https://vercel.com/docs/connect/pricing"
+        },
+        {
+          "id": "ref-4",
+          "url": "https://vercel.com/docs/connect/concepts/connectors"
+        },
+        {
+          "id": "ref-5",
+          "url": "https://vercel.com/docs/connect/concepts/tokens"
+        },
+        {
+          "id": "ref-6",
+          "url": "https://vercel.com/docs/connect/providers"
+        },
+        {
+          "id": "ref-7",
+          "url": "https://vercel.com/legal/service-terms#connect"
+        }
+      ],
+      "summary": "A Vercel runtime credential broker, GA 2026-08-25, with 100+ preset connectors and a directory of 1,000+ managed, preset and experimental providers ([GA details](https://vercel.com/changelog/vercel-connect-ga), per Codex review 2026-11-07). The token backend is Vercel's. It is not sold as a white-label service. With Vercel-managed apps, the consent screen shows Vercel's client. With our own client ID the consent screen shows our brand, but the callback is connect.vercel.com. The managed list is Slack, GitHub, Linear, Microsoft, Snowflake and Salesforce, with no Google. Callers must be Vercel-linked projects, so a desktop app would need a Vercel team token and Connect is usable only behind our own hosted service. Vercel's service terms bar routing non-public personal (financial) information, health information and cardholder data through it without Vercel's written approval. Token export is not stated. Pro costs $3 per 1,000 token requests ([docs](https://vercel.com/docs/connect), [pricing](https://vercel.com/docs/connect/pricing), [connectors](https://vercel.com/docs/connect/concepts/connectors), [tokens](https://vercel.com/docs/connect/concepts/tokens), [providers](https://vercel.com/docs/connect/providers), [service terms](https://vercel.com/legal/service-terms#connect), checked 2026-11-09).",
+      "types": [
+        "commercial-service"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "tools-connections",
+          "reason": "A candidate token backend behind the BrainDrive Connections service, with our own registrations. It is not the service itself and not a way to skip our registrations. A model for how the host holds credentials so sandboxes never keep them. Before relying on it: confirm customer-facing use and financial data with Vercel, and compare with Nango, which can be self-hosted. Building blocks 4, 12.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "tools-connections"
+      ],
+      "id": "vercel-mcp",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Not stated; open-source status unknown. Use is under Vercel's AI Product Terms.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Vercel MCP",
+      "path": "technologies/vercel-mcp.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#vercel-mcp"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://vercel.com/docs/agent-resources/vercel-mcp"
+        }
+      ],
+      "summary": "Vercel's official MCP server, hosted by Vercel at `https://mcp.vercel.com` (remote, Streamable HTTP). It manages Vercel projects, deployments, domains and DNS, environment variables, logs, analytics and Sandboxes, and can deploy code. Sign-in is OAuth, and the AI gets the same access as the owner's Vercel account; the owner approves each connection. Clients connect either after Vercel reviews them or, with no review, by identifying themselves with a Client ID Metadata Document (CIMD). It shows deployments as an interactive card, possibly an MCP App (not confirmed) ([docs](https://vercel.com/docs/agent-resources/vercel-mcp), checked 2026-11-09).",
+      "types": [
+        "software"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "tools-connections",
+          "reason": "A login-needing app from elsewhere, so Phase 3: the route for publishing the website to Vercel, with the Vercel login held by the local broker, not the app. A named test case in the Phase 2 top-50 app spike: it accepts a new sign-in client through CIMD, so BrainDrive should support CIMD as a client, and its deployment card is a real app from elsewhere with a screen. Its Sandboxes tools run code on Vercel's cloud, not the owner's machine, so they are not the Phase 2 sandbox. Building blocks 4 and 17.",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "sandboxes-execution",
+        "hosting-deployment"
+      ],
+      "id": "vercel-sandbox",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "The SDK and CLI repo is Apache 2.0; the hosted sandbox is a proprietary service ([repo](https://github.com/vercel/sandbox)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Vercel Sandbox",
+      "path": "technologies/vercel-sandbox.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#vercel-sandbox"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://github.com/vercel/sandbox"
+        }
+      ],
+      "summary": "Vercel's isolated Linux microVMs on Firecracker. The open repo is the SDK and CLI only, and the Firecracker backend is Vercel-managed. Not a self-hostable control plane.",
+      "types": [
+        "commercial-service"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "sandboxes-execution",
+          "reason": "Safe place to run generated code, and a managed option for packaged apps with code of their own. Screen-only apps and apps from elsewhere do not need it. Building block 3. [repo](https://github.com/vercel/sandbox)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "scheduling-workflows",
+        "hosting-deployment"
+      ],
+      "id": "vercel-schedules-public-beta",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Proprietary service. SDK license not stated.",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Vercel Schedules (public beta)",
+      "path": "technologies/vercel-schedules-public-beta.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#vercel-schedules-public-beta"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://vercel.com/changelog/vercel-schedules-is-now-in-public-beta"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://vercel.com/blog/introducing-vercel-schedules"
+        }
+      ],
+      "summary": "A managed Vercel service for one-time and recurring schedules, announced in public beta on 2026-11-04. Public beta pricing is $5 per million runs and $10 per million creations on Pro and Enterprise; Hobby includes 500 creations and 5,000 runs ([changelog](https://vercel.com/changelog/vercel-schedules-is-now-in-public-beta), per Codex review 2026-11-07). Self-hosting and GA date are not stated.",
+      "types": [
+        "commercial-service"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "scheduling-workflows",
+          "reason": "Eve agents hosted on Vercel can create schedules at run time. For owner-hosted BrainDrive it would sit behind an adapter. Building block 10. [blog](https://vercel.com/blog/introducing-vercel-schedules)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "scheduling-workflows"
+      ],
+      "id": "vercel-workflow-sdk",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "Apache 2.0 ([repo](https://github.com/vercel/workflow)).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "Vercel Workflow SDK",
+      "path": "technologies/vercel-workflow-sdk.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#vercel-workflow-sdk"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://workflow-sdk.dev/worlds/postgres"
+        },
+        {
+          "id": "ref-2",
+          "url": "https://github.com/vercel/workflow"
+        }
+      ],
+      "summary": "Vercel's durable function library for TypeScript. Eve is built on it. It self-hosts through the official Postgres world, `@workflow/world-postgres`, described as a production-ready self-hosted backend for Docker, Kubernetes and VMs ([docs](https://workflow-sdk.dev/worlds/postgres), per Codex review 2026-11-07).",
+      "types": [
+        "library"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "scheduling-workflows",
+          "reason": "Durable waits, retries and resume. Building blocks 7, 10. [repo](https://github.com/vercel/workflow)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "identity-authentication"
+      ],
+      "id": "webauthn-level-3-passkeys",
+      "last_reviewed": null,
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "W3C Recommendation with royalty-free patent commitments ([spec](https://www.w3.org/TR/webauthn-3/), per Codex review 2026-11-07).",
+          "scope": "original assessment",
+          "verification": "unverified"
+        }
+      ],
+      "name": "WebAuthn Level 3 (passkeys)",
+      "path": "technologies/webauthn-level-3-passkeys.md",
+      "self_hostable": "unknown",
+      "sources": [
+        {
+          "id": "legacy",
+          "url": "https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#webauthn-level-3-passkeys"
+        },
+        {
+          "id": "ref-1",
+          "url": "https://www.w3.org/TR/webauthn-3/"
+        }
+      ],
+      "summary": "An August 2026 W3C Recommendation for passkeys and locally approved public-key sign-in (per Codex review 2026-11-07).",
+      "types": [
+        "standard"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "legacy"
+          ],
+          "id": "identity-authentication",
+          "reason": "Desktop unlock and hosted owner sign-in without making Vercel identity canonical. Building block 12. [spec](https://www.w3.org/TR/webauthn-3/)",
+          "reconsider_when": null,
+          "research_status": "unknown"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}
