@@ -3717,6 +3717,74 @@
     },
     {
       "categories": [
+        "identity-authentication",
+        "permissions-security"
+      ],
+      "id": "spiffe-spire-and-ietf-wimse",
+      "last_reviewed": "2026-12-16",
+      "licenses": [
+        {
+          "identifier": "Apache-2.0",
+          "note": "CNCF graduated projects under Apache License 2.0.",
+          "scope": "SPIFFE specifications and SPIRE runtime",
+          "verification": "verified"
+        },
+        {
+          "identifier": null,
+          "note": "IETF Trust Legal Provisions and BCP 78/79; extracted code Revised BSD.",
+          "scope": "IETF WIMSE drafts",
+          "verification": "verified"
+        }
+      ],
+      "name": "SPIFFE, SPIRE and IETF WIMSE",
+      "path": "technologies/spiffe-spire-and-ietf-wimse.md",
+      "self_hostable": "yes",
+      "sources": [
+        {
+          "accessed": "2026-12-16",
+          "id": "spiffe-site",
+          "url": "https://spiffe.io/"
+        },
+        {
+          "accessed": "2026-12-16",
+          "id": "spiffe-repo",
+          "url": "https://github.com/spiffe/spiffe"
+        },
+        {
+          "accessed": "2026-12-16",
+          "id": "spire-repo",
+          "url": "https://github.com/spiffe/spire"
+        },
+        {
+          "accessed": "2026-12-16",
+          "id": "ietf-wimse",
+          "url": "https://datatracker.ietf.org/wg/wimse/about/"
+        }
+      ],
+      "summary": "CNCF graduated cryptographic workload identity standard (SPIFFE) and runtime (SPIRE), alongside the IETF WIMSE working group standardizing multi-system workload identity tokens (WIT) without static secrets or cloud-vendor lock-in.",
+      "types": [
+        "standard",
+        "specification",
+        "software"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "spiffe-site",
+            "spiffe-repo",
+            "spire-repo",
+            "ietf-wimse"
+          ],
+          "id": "agent-identity",
+          "reason": "Vendor-neutral, fully self-hostable cryptographic workload identity (X.509 and JWT SVIDs) and multi-system workload tokens (WIMSE). Strong fit for self-hosted PAA clusters and multi-agent runtimes, though heavier than a single-laptop Phase 1 personal AI needs today.",
+          "reconsider_when": "Revisit for Phase 3/4 autonomous agents, multi-device personal clusters, or BrainDrive Managed Hosting.",
+          "research_status": "researched"
+        }
+      ]
+    },
+    {
+      "categories": [
         "memory-storage"
       ],
       "id": "sqlite",
@@ -4537,6 +4605,70 @@
           "reason": "Desktop unlock and hosted owner sign-in without making Vercel identity canonical. Building block 12. [spec](https://www.w3.org/TR/webauthn-3/)",
           "reconsider_when": null,
           "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "identity-authentication",
+        "permissions-security"
+      ],
+      "id": "workload-authorization-grant-wag",
+      "last_reviewed": "2026-12-16",
+      "licenses": [
+        {
+          "identifier": null,
+          "note": "IETF Trust Legal Provisions and BCP 78/79; extracted code Revised BSD (Internet-Draft work in progress).",
+          "scope": "specification",
+          "verification": "verified"
+        }
+      ],
+      "name": "Workload Authorization Grant (WAG)",
+      "path": "technologies/workload-authorization-grant-wag.md",
+      "self_hostable": "partial",
+      "sources": [
+        {
+          "accessed": "2026-12-16",
+          "id": "ietf-wag",
+          "url": "https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/"
+        },
+        {
+          "accessed": "2026-12-16",
+          "id": "ietf-rfc7523",
+          "url": "https://datatracker.ietf.org/doc/html/rfc7523"
+        },
+        {
+          "accessed": "2026-12-16",
+          "id": "ietf-trust",
+          "url": "https://trustee.ietf.org/license-info"
+        }
+      ],
+      "summary": "An IETF Internet-Draft (draft-carleton-workload-authz-grant) profiling RFC 7523 JWT Authorization Grant so autonomous AI agents and workloads obtain scoped OAuth access tokens with per-agent identity, audit trails, and revocation instead of shared API keys or human logins.",
+      "types": [
+        "specification",
+        "protocol"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "ietf-wag",
+            "ietf-rfc7523"
+          ],
+          "id": "agent-identity",
+          "reason": "Gives each autonomous agent a non-reassignable cryptographic identity (sub) and short-lived signed JWT assertions (urn:ietf:params:oauth:token-type:wag) exchanged for scoped OAuth tokens, closing the shared-key and human-impersonation attribution gap across MCP servers and external APIs. Designed primarily for platform-hosted issuers; for user-owned PAA systems, the owner's Auth component would need to serve as the trusted issuer.",
+          "reconsider_when": "Revisit as the IETF draft stabilizes toward RFC status and client/MCP server support matures beyond early beta.",
+          "research_status": "researched"
+        },
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "ietf-wag"
+          ],
+          "id": "permissions-security",
+          "reason": "Enables per-agent least-privilege scoping and single-agent revocation without rotating shared credentials. Pairs with RFC 9396 Rich Authorization Requests and RFC 8693 Token Exchange inside the broker.",
+          "reconsider_when": "Promote to candidate for BrainDrive Phase 3/4 once external service providers accept owner-hosted WAG issuers.",
+          "research_status": "researched"
         }
       ]
     }

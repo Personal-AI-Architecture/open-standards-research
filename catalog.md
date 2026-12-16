@@ -1,4 +1,4 @@
-# 95 technologies and research groups
+# 97 technologies and research groups
 
 [Browse by problem](README.md) · [Review queue](review.md) · [Status definitions](methodology.md)
 
@@ -85,6 +85,7 @@ One row per use case. Decisions describe the cited evidence as of its review.
 | [SBOM formats (CycloneDX and SPDX)](technologies/sbom-formats-cyclonedx-and-spdx.md) | specification | permissions-security | unknown | candidate | Unknown |
 | [Sigstore cosign](technologies/sigstore-cosign.md) | tool | permissions-security | unknown | candidate | Unknown |
 | [SLSA](technologies/slsa.md) | specification, framework | permissions-security | unknown | candidate | Unknown |
+| [SPIFFE, SPIRE and IETF WIMSE](technologies/spiffe-spire-and-ietf-wimse.md) | standard, specification, software | agent-identity | researched | watching | 2026-12-16 |
 | [SQLite](technologies/sqlite.md) | software | memory-storage | unknown | candidate | Unknown |
 | [Strands Agents (AWS)](technologies/strands.md) | framework | agent-frameworks | compared | candidate | Unknown |
 | [Streamdown](technologies/streamdown.md) | library | interactive-apps | unknown | watching | Unknown |
@@ -103,3 +104,5 @@ One row per use case. Decisions describe the cited evidence as of its review.
 | [Vercel Schedules (public beta)](technologies/vercel-schedules-public-beta.md) | commercial-service | scheduling-workflows | unknown | candidate | Unknown |
 | [Vercel Workflow SDK](technologies/vercel-workflow-sdk.md) | library | scheduling-workflows | unknown | candidate | Unknown |
 | [WebAuthn Level 3 (passkeys)](technologies/webauthn-level-3-passkeys.md) | standard | identity-authentication | unknown | candidate | Unknown |
+| [Workload Authorization Grant (WAG)](technologies/workload-authorization-grant-wag.md) | specification, protocol | agent-identity | researched | candidate | 2026-12-16 |
+| [Workload Authorization Grant (WAG)](technologies/workload-authorization-grant-wag.md) | specification, protocol | permissions-security | researched | watching | 2026-12-16 |

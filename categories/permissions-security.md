@@ -21,6 +21,9 @@ How do I limit and audit what an agent can do?
 | [SBOM formats (CycloneDX and SPDX)](../technologies/sbom-formats-cyclonedx-and-spdx.md) | specification | permissions-security | unknown | candidate | Unknown |
 | [Sigstore cosign](../technologies/sigstore-cosign.md) | tool | permissions-security | unknown | candidate | Unknown |
 | [SLSA](../technologies/slsa.md) | specification, framework | permissions-security | unknown | candidate | Unknown |
+| [SPIFFE, SPIRE and IETF WIMSE](../technologies/spiffe-spire-and-ietf-wimse.md) | standard, specification, software | agent-identity | researched | watching | 2026-12-16 |
 | [The Update Framework (TUF)](../technologies/the-update-framework-tuf.md) | tool | permissions-security | unknown | candidate | Unknown |
 | [Token revocation (RFC 7009) and DPoP (RFC 9449)](../technologies/token-revocation-rfc-7009-and-dpop-rfc-9449.md) | standard | identity-authentication | unknown | candidate | Unknown |
+| [Workload Authorization Grant (WAG)](../technologies/workload-authorization-grant-wag.md) | specification, protocol | agent-identity | researched | candidate | 2026-12-16 |
+| [Workload Authorization Grant (WAG)](../technologies/workload-authorization-grant-wag.md) | specification, protocol | permissions-security | researched | watching | 2026-12-16 |
 <!-- end -->
