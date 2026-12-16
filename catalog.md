@@ -1,4 +1,4 @@
-# 95 technologies and research groups
+# 96 technologies and research groups
 
 [Browse by problem](README.md) · [Review queue](review.md) · [Status definitions](methodology.md)
 
@@ -93,6 +93,8 @@ One row per use case. Decisions describe the cited evidence as of its review.
 | [Tailscale remote access](technologies/tailscale-remote-access.md) | commercial-service | hosting-deployment | unknown | unknown | Unknown |
 | [Temporal](technologies/temporal.md) | runtime | scheduling-workflows | unknown | candidate | Unknown |
 | [The Update Framework (TUF)](technologies/the-update-framework-tuf.md) | tool | permissions-security | unknown | candidate | Unknown |
+| [Thou (Block)](technologies/thou.md) | protocol | portable-personal-context | researched | watching | 2026-12-16 |
+| [Thou (Block)](technologies/thou.md) | protocol | standing-restrictions | researched | watching | 2026-12-16 |
 | [Token revocation (RFC 7009) and DPoP (RFC 9449)](technologies/token-revocation-rfc-7009-and-dpop-rfc-9449.md) | standard | identity-authentication | unknown | candidate | Unknown |
 | [UniBee](technologies/unibee.md) | software | payments-commerce | compared | set-aside | Unknown |
 | [Vercel AI Gateway](technologies/vercel-ai-gateway.md) | commercial-service | models-inference | unknown | candidate | Unknown |

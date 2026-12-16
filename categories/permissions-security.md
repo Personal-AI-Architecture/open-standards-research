@@ -22,5 +22,7 @@ How do I limit and audit what an agent can do?
 | [Sigstore cosign](../technologies/sigstore-cosign.md) | tool | permissions-security | unknown | candidate | Unknown |
 | [SLSA](../technologies/slsa.md) | specification, framework | permissions-security | unknown | candidate | Unknown |
 | [The Update Framework (TUF)](../technologies/the-update-framework-tuf.md) | tool | permissions-security | unknown | candidate | Unknown |
+| [Thou (Block)](../technologies/thou.md) | protocol | portable-personal-context | researched | watching | 2026-12-16 |
+| [Thou (Block)](../technologies/thou.md) | protocol | standing-restrictions | researched | watching | 2026-12-16 |
 | [Token revocation (RFC 7009) and DPoP (RFC 9449)](../technologies/token-revocation-rfc-7009-and-dpop-rfc-9449.md) | standard | identity-authentication | unknown | candidate | Unknown |
 <!-- end -->

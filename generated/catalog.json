@@ -4059,6 +4059,94 @@
     },
     {
       "categories": [
+        "memory-storage",
+        "permissions-security"
+      ],
+      "id": "thou",
+      "last_reviewed": "2026-12-16",
+      "licenses": [
+        {
+          "identifier": "Apache-2.0",
+          "note": "The repository publishes both under the Apache License 2.0.",
+          "scope": "Protocol and reference implementation",
+          "verification": "verified"
+        }
+      ],
+      "name": "Thou (Block)",
+      "path": "technologies/thou.md",
+      "self_hostable": "yes",
+      "sources": [
+        {
+          "accessed": "2026-12-16",
+          "id": "project",
+          "url": "https://github.com/block/thou"
+        },
+        {
+          "accessed": "2026-12-16",
+          "id": "host",
+          "url": "https://github.com/block/thou/blob/4eccfa898cce9e55f986f1b368c10cee616b599c/protocol/HOST.md"
+        },
+        {
+          "accessed": "2026-12-16",
+          "id": "store",
+          "url": "https://github.com/block/thou/blob/4eccfa898cce9e55f986f1b368c10cee616b599c/protocol/STORE.md"
+        },
+        {
+          "accessed": "2026-12-16",
+          "id": "implementation",
+          "url": "https://github.com/block/thou/blob/4eccfa898cce9e55f986f1b368c10cee616b599c/layer/README.md"
+        },
+        {
+          "accessed": "2026-12-16",
+          "id": "license",
+          "url": "https://github.com/block/thou/blob/4eccfa898cce9e55f986f1b368c10cee616b599c/LICENSE"
+        },
+        {
+          "accessed": "2026-12-16",
+          "id": "paa-gateway",
+          "url": "https://github.com/Personal-AI-Architecture/the-architecture/blob/387f3e021f3ae595ffe171aed51ba5be8ecf08a5/architecture/gateway-spec.md"
+        },
+        {
+          "accessed": "2026-12-16",
+          "id": "paa-auth",
+          "url": "https://github.com/Personal-AI-Architecture/the-architecture/blob/387f3e021f3ae595ffe171aed51ba5be8ecf08a5/architecture/auth-spec.md"
+        }
+      ],
+      "summary": "An experimental protocol for sharing a personal profile across AI agents while the owner controls what agents remember and which actions they must block.",
+      "types": [
+        "protocol"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "project",
+            "host",
+            "store",
+            "paa-gateway"
+          ],
+          "id": "portable-personal-context",
+          "reason": "The owner can edit a local profile and take it to another agent. An agent that infers a preference must propose the exact change for review before adding it to the profile.",
+          "reconsider_when": "Test whether two agents can share approved context, honor a refusal and stop recalling the profile when the owner switches memory off.",
+          "research_status": "researched"
+        },
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "host",
+            "store",
+            "implementation",
+            "paa-auth"
+          ],
+          "id": "standing-restrictions",
+          "reason": "An owner can block a tool across sessions. The restriction stays in force when personal memory is off, and a saved preference cannot grant permission to act.",
+          "reconsider_when": "Test whether Auth can enforce the same restriction when the owner changes tools or providers and report any gaps in coverage.",
+          "research_status": "researched"
+        }
+      ]
+    },
+    {
+      "categories": [
         "identity-authentication",
         "permissions-security"
       ],
