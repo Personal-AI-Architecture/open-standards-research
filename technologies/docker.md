@@ -14,6 +14,11 @@ licenses:
   verification: unverified
   note: 'Moby (Docker Engine upstream) is Apache 2.0 ([repo](https://github.com/moby/moby)). The OCI image spec is Apache 2.0 ([repo](https://github.com/opencontainers/image-spec)). The Dev Containers spec is CC-BY-4.0 ([repo](https://github.com/devcontainers/spec)). Docker Desktop is not described as open source; it is free for personal use and for companies under 250 employees and $10M revenue, and paid above that ([Docker docs](https://docs.docker.com/subscription/desktop-license/)). Sandbox providers:
     not covered here.'
+directory:
+  section: implementations
+  terms: Moby Apache-2.0, Desktop separate
+  steward: Docker (Moby)
+  portability: Can another runtime run the same OCI image?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

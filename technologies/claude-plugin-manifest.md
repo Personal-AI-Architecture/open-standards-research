@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Not confirmed. The plugin reference does not state a license for the format itself ([docs](https://code.claude.com/docs/en/plugins-reference)).
+directory:
+  section: alternatives
+  terms: Vendor format, terms unknown
+  steward: Anthropic
+  portability: Which manifest fields work in other hosts?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

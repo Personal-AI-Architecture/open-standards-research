@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: 'MCP Registry: the same Apache 2.0 and MIT transition as MCP ([repo](https://github.com/modelcontextprotocol/registry)). The other listing standards: not confirmed, since the entry does not name them.'
+directory:
+  section: implementations
+  terms: Registry Apache-2.0 and legacy MIT
+  steward: MCP project
+  portability: Can another registry serve the same listings?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

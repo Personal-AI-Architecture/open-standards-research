@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Open source; exact license not checked ([AI SDK 7](https://vercel.com/changelog/ai-sdk-7)).
+directory:
+  section: implementations
+  terms: Open source, terms unchecked
+  steward: Vercel
+  portability: What state survives a change of harness?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

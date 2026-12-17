@@ -52,5 +52,12 @@
     "no",
     "unknown",
     "not-applicable"
-  ]
+  ],
+  "directory_sections": {
+    "standards": "Open standards and protocols",
+    "emerging": "Emerging open specifications",
+    "implementations": "Open-source implementations",
+    "alternatives": "Commercial and proprietary alternatives",
+    "pending": "Pending classification"
+  }
 }

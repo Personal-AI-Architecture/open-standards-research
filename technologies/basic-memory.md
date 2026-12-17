@@ -11,7 +11,12 @@ licenses:
   identifier: null
   verification: unverified
   note: AGPL-3.0.
-self_hostable: unknown
+directory:
+  section: implementations
+  terms: AGPL-3.0
+  steward: Basic Machines
+  portability: Can you rebuild the index from local Markdown?
+self_hostable: 'yes'
 last_reviewed: null
 use_cases:
 - id: memory-storage

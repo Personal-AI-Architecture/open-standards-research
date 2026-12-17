@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Proprietary.
+directory:
+  section: alternatives
+  terms: Proprietary services
+  steward: Paddle and Lemon Squeezy
+  portability: Who controls customer relationships after a move?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

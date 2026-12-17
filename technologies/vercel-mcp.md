@@ -12,6 +12,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Not stated; open-source status unknown. Use is under Vercel's AI Product Terms.
+directory:
+  section: alternatives
+  terms: Vercel AI Product Terms
+  steward: Vercel
+  portability: Which tools require a Vercel account?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

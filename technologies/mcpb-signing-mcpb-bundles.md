@@ -13,7 +13,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache-2.0 for new contributions, MIT for existing code.
-self_hostable: unknown
+directory:
+  section: standards
+  terms: Apache-2.0 and legacy MIT
+  steward: MCP project
+  portability: Will another host verify the bundle signature?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: skills-plugins

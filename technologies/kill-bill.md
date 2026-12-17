@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache 2.0.
+directory:
+  section: implementations
+  terms: Apache-2.0
+  steward: The Billing Project
+  portability: Can you migrate subscriptions to another processor?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

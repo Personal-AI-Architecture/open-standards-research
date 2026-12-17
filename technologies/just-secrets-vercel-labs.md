@@ -12,6 +12,11 @@ licenses:
   identifier: null
   verification: unverified
   note: MIT ([repo](https://github.com/vercel-labs/just-secrets), per Codex review 2026-11-07).
+directory:
+  section: implementations
+  terms: MIT
+  steward: Vercel Labs
+  portability: What must be reconnected on a new device?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

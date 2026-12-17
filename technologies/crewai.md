@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: MIT ([repo](https://github.com/crewAIInc/crewAI)).
+directory:
+  section: implementations
+  terms: MIT framework
+  steward: CrewAI
+  portability: Which features require the managed suite?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

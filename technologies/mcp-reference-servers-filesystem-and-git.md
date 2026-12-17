@@ -12,6 +12,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache-2.0 for new code, MIT for older code ([repo](https://github.com/modelcontextprotocol/servers)).
+directory:
+  section: implementations
+  terms: Apache-2.0 and legacy MIT
+  steward: MCP steering group
+  portability: Can you preserve file access limits on a new host?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

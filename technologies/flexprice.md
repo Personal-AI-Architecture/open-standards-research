@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: AGPL-3.0, with a commercially licensed enterprise folder.
+directory:
+  section: implementations
+  terms: AGPL-3.0 core, enterprise separate
+  steward: Squirrelly Technologies
+  portability: Which billing functions require enterprise code?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

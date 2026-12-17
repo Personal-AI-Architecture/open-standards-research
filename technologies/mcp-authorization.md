@@ -13,7 +13,12 @@ licenses:
   identifier: null
   verification: unverified
   note: 'Same as the MCP spec: Apache 2.0 for new contributions, MIT for older ones ([repo](https://github.com/modelcontextprotocol/modelcontextprotocol)).'
-self_hostable: unknown
+directory:
+  section: standards
+  terms: Apache-2.0 and legacy MIT
+  steward: MCP project
+  portability: Can the owner reconnect through a new client?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: tools-connections

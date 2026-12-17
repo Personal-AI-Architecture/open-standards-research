@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: The server is MIT; cloud terms are separate ([repo](https://github.com/temporalio/temporal)).
+directory:
+  section: implementations
+  terms: MIT server, cloud separate
+  steward: Temporal Technologies
+  portability: Can in-flight work move to a new server?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

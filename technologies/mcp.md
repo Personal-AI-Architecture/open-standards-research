@@ -12,7 +12,12 @@ licenses:
   identifier: null
   verification: unverified
   note: New code and spec contributions are Apache 2.0 and docs are CC-BY-4.0. Older contributions whose authors have not agreed to relicense remain MIT ([repo](https://github.com/modelcontextprotocol/modelcontextprotocol)).
-self_hostable: unknown
+directory:
+  section: standards
+  terms: Apache-2.0 and legacy MIT
+  steward: Agentic AI Foundation
+  portability: Which tools work unchanged in another host?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: tools-connections

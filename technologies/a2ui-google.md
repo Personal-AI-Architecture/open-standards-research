@@ -13,7 +13,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache-2.0 (confirmed 2026-11-09). Spec v1.0; SDKs pre-1.0.
-self_hostable: unknown
+directory:
+  section: standards
+  terms: Apache-2.0
+  steward: A2UI project
+  portability: Which components can both hosts render?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: interactive-apps

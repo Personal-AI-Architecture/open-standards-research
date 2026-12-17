@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache-2.0 ([repo](https://github.com/agentgateway/agentgateway)).
+directory:
+  section: implementations
+  terms: Apache-2.0
+  steward: Linux Foundation
+  portability: Can a replacement gateway enforce the same policies?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

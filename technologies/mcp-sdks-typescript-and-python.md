@@ -11,6 +11,15 @@ licenses:
   identifier: null
   verification: unverified
   note: To confirm before use.
+- scope: SDK code
+  identifier: null
+  verification: verified
+  note: TypeScript Apache-2.0 and MIT, Python MIT (repository license files checked 2026-12-16).
+directory:
+  section: implementations
+  terms: TypeScript Apache-2.0 and MIT, Python MIT
+  steward: MCP project
+  portability: Are tool schemas compatible across both SDKs?
 self_hostable: unknown
 last_reviewed: null
 use_cases:
@@ -22,6 +31,12 @@ use_cases:
   evidence:
   - legacy
 sources:
+- id: python-sdk-license
+  url: https://github.com/modelcontextprotocol/python-sdk/blob/main/LICENSE
+  accessed: '2026-12-16'
+- id: typescript-sdk-license
+  url: https://github.com/modelcontextprotocol/typescript-sdk/blob/main/LICENSE
+  accessed: '2026-12-16'
 - id: legacy
   url: https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#mcp-sdks-typescript-and-python
 - id: ref-1
@@ -45,7 +60,7 @@ The official software kits for building MCP servers. Tier 1 SDKs include TypeScr
 
 **tools-connections** — The base for the Memory-tools server. BrainDrive's first-party Memory MCP service on `dev` is already built on the official SDK, and Phase 2 extends it; no outside server fits better. Building blocks 2, 17. [SDK list](https://modelcontextprotocol.io/docs/sdk)
 
-Sources — [legacy](https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#mcp-sdks-typescript-and-python) · [ref-1](https://modelcontextprotocol.io/docs/sdk) · [ref-2](https://github.com/modelcontextprotocol/typescript-sdk) · [ref-3](https://github.com/modelcontextprotocol/python-sdk)
+Sources — [python-sdk-license](https://github.com/modelcontextprotocol/python-sdk/blob/main/LICENSE) · [typescript-sdk-license](https://github.com/modelcontextprotocol/typescript-sdk/blob/main/LICENSE) · [legacy](https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#mcp-sdks-typescript-and-python) · [ref-1](https://modelcontextprotocol.io/docs/sdk) · [ref-2](https://github.com/modelcontextprotocol/typescript-sdk) · [ref-3](https://github.com/modelcontextprotocol/python-sdk)
 
 [All topics](../README.md) · [Method](../methodology.md)
 <!-- end -->

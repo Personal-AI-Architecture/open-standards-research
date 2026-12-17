@@ -11,7 +11,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Not confirmed. The pages read did not show a license or IPR notice ([spec](https://openid.net/specs/openid-connect-core-1_0.html)).
-self_hostable: unknown
+directory:
+  section: standards
+  terms: Unknown
+  steward: OpenID Foundation
+  portability: How are accounts matched after an issuer change?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: identity-authentication

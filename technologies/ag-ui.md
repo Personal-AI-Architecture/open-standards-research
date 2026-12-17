@@ -11,7 +11,12 @@ licenses:
   identifier: null
   verification: unverified
   note: MIT ([repo](https://github.com/ag-ui-protocol/ag-ui)).
-self_hostable: unknown
+directory:
+  section: standards
+  terms: MIT
+  steward: CopilotKit
+  portability: Can a different frontend replay the same events?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: interactive-apps

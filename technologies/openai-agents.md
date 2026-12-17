@@ -12,6 +12,11 @@ licenses:
   identifier: null
   verification: unverified
   note: The Python SDK is MIT ([repo](https://github.com/openai/openai-agents-python)). The hosted OpenAI API is a proprietary service.
+directory:
+  section: implementations
+  terms: MIT Python SDK, API separate
+  steward: OpenAI
+  portability: Which features depend on hosted APIs?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

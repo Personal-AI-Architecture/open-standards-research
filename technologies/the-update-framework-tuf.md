@@ -12,7 +12,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Community Specification License; implementations such as Python TUF are Apache-2.0 ([spec](https://theupdateframework.github.io/specification/latest/), per Codex review 2026-11-07).
-self_hostable: unknown
+directory:
+  section: standards
+  terms: Community Specification License
+  steward: CNCF
+  portability: Who controls the keys when the update host changes?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: permissions-security

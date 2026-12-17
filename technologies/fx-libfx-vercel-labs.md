@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache 2.0 ([repo](https://github.com/vercel-labs/fx)).
+directory:
+  section: implementations
+  terms: Apache-2.0
+  steward: Vercel Labs
+  portability: Can you reuse tools outside the embedded agent?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

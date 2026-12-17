@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache 2.0 (LICENSE file in the [repo](https://github.com/vercel/streamdown), read 2026-11-09).
+directory:
+  section: implementations
+  terms: Apache-2.0
+  steward: Vercel
+  portability: Will another renderer display the same Markdown?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

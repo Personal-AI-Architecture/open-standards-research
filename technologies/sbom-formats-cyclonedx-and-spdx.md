@@ -12,7 +12,12 @@ licenses:
   identifier: null
   verification: unverified
   note: 'CycloneDX: Apache-2.0. SPDX: to confirm before use.'
-self_hostable: unknown
+directory:
+  section: standards
+  terms: CycloneDX Apache-2.0, SPDX unchecked
+  steward: OWASP and Ecma (CycloneDX)
+  portability: Which fields survive format conversion?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: permissions-security

@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: The repo's license file is MIT, but its README says use is governed by Anthropic's Commercial Terms of Service, including for products you offer to your own customers ([repo](https://github.com/anthropics/claude-agent-sdk-python)).
+directory:
+  section: alternatives
+  terms: MIT repo, commercial use terms
+  steward: Anthropic
+  portability: Which capabilities require the Claude service?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

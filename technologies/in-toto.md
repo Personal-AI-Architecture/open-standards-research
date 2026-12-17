@@ -12,7 +12,16 @@ licenses:
   identifier: null
   verification: unverified
   note: Not confirmed.
-self_hostable: unknown
+- scope: Repository
+  identifier: Apache-2.0
+  verification: verified
+  note: Apache-2.0 (attestations) (repository license files checked 2026-12-16).
+directory:
+  section: emerging
+  terms: Apache-2.0 (attestations)
+  steward: CNCF
+  portability: Can another verifier read the signed claim?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: permissions-security
@@ -23,6 +32,9 @@ use_cases:
   evidence:
   - legacy
 sources:
+- id: attestation-license
+  url: https://github.com/in-toto/attestation/blob/main/LICENSE
+  accessed: '2026-12-16'
 - id: legacy
   url: https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#in-toto
 - id: ref-1
@@ -42,7 +54,7 @@ A standard envelope for signed claims about how software was built. SLSA provena
 
 **permissions-security** — Defer until there is a public update channel or other publishers. See also [The Update Framework (TUF)](the-update-framework-tuf.md). Building block 13. [repo](https://github.com/in-toto/attestation)
 
-Sources — [legacy](https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#in-toto) · [ref-1](https://github.com/in-toto/attestation)
+Sources — [attestation-license](https://github.com/in-toto/attestation/blob/main/LICENSE) · [legacy](https://github.com/Personal-AI-Architecture/open-standards-research/blob/58b1032c2918a815ac0e4f9caaeab6e7d4af4fff/standards-and-frameworks.md#in-toto) · [ref-1](https://github.com/in-toto/attestation)
 
 [All topics](../README.md) · [Method](../methodology.md)
 <!-- end -->

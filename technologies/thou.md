@@ -9,6 +9,11 @@ licenses:
     identifier: Apache-2.0
     verification: verified
     note: The repository publishes both under the Apache License 2.0.
+directory:
+  section: emerging
+  terms: Apache-2.0
+  steward: Block
+  portability: Will a second agent honor rejected memories and restrictions?
 self_hostable: 'yes'
 last_reviewed: '2026-12-16'
 use_cases:

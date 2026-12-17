@@ -14,6 +14,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Proprietary service. The SDK is Apache 2.0 per the Library notes (not rechecked).
+directory:
+  section: alternatives
+  terms: Proprietary service
+  steward: Vercel
+  portability: Which accounts need to be reconnected?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

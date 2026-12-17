@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache 2.0 ([repo](https://github.com/vercel/eve)).
+directory:
+  section: implementations
+  terms: Apache-2.0
+  steward: Vercel
+  portability: Which runtime services must you replace?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

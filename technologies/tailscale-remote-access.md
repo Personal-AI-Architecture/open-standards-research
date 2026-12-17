@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Proprietary service. The daemon and CLI are open source under BSD-3-Clause; some GUI apps are not open source, and the coordination server is not confirmed ([repo](https://github.com/tailscale/tailscale)).
+directory:
+  section: alternatives
+  terms: Proprietary service, BSD clients in part
+  steward: Tailscale
+  portability: Can you replace the coordination service?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

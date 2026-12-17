@@ -12,6 +12,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Proprietary service. Its JavaScript and Go SDKs are MIT ([JavaScript SDK](https://github.com/1Password/onepassword-sdk-js), [Go SDK](https://github.com/1Password/onepassword-sdk-go), read 2026-11-09). Other products not rechecked.
+directory:
+  section: alternatives
+  terms: Proprietary service, MIT SDKs
+  steward: 1Password
+  portability: Can you move secrets and access rules to another vault?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

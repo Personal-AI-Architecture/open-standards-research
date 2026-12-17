@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: AGPL-3.0.
+directory:
+  section: implementations
+  terms: AGPL-3.0
+  steward: UniBee team
+  portability: Can customers switch payment gateways?
 self_hostable: unknown
 last_reviewed: null
 use_cases:
