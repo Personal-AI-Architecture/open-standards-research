@@ -12,6 +12,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache 2.0 repo; self-hosting not confirmed.
+directory:
+  section: alternatives
+  terms: Apache-2.0 repo, service separate
+  steward: Polar
+  portability: Can the seller migrate existing subscriptions?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

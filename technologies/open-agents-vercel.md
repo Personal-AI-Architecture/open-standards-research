@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: MIT ([repo](https://github.com/vercel-labs/open-agents)).
+directory:
+  section: implementations
+  terms: MIT
+  steward: Vercel Labs
+  portability: What would replacing the sandbox require?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

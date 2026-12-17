@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Proprietary hosted service; its SDKs are MIT ([stripe-node](https://github.com/stripe/stripe-node)).
+directory:
+  section: alternatives
+  terms: Proprietary service, MIT SDKs
+  steward: Stripe
+  portability: What must customers reauthorize when moving?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

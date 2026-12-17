@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: MIT ([repo](https://github.com/microsoft/agent-framework)).
+directory:
+  section: implementations
+  terms: MIT
+  steward: Microsoft
+  portability: Can you run the agent outside its hosted environment?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

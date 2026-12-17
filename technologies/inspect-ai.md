@@ -11,7 +11,12 @@ licenses:
   identifier: null
   verification: unverified
   note: MIT ([site](https://inspect.aisi.org.uk/), per Codex review 2026-11-07).
-self_hostable: unknown
+directory:
+  section: implementations
+  terms: MIT
+  steward: UK AI Security Institute and Meridian Labs
+  portability: Can another sandbox run the evaluation?
+self_hostable: 'yes'
 last_reviewed: null
 use_cases:
 - id: observability-evals

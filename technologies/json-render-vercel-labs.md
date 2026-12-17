@@ -13,6 +13,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache 2.0 (confirmed 2026-11-09).
+directory:
+  section: implementations
+  terms: Apache-2.0
+  steward: Vercel Labs
+  portability: Which components must another host implement?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

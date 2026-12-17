@@ -11,7 +11,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache 2.0 ([repo](https://github.com/cloudevents/spec)).
-self_hostable: unknown
+directory:
+  section: standards
+  terms: Apache-2.0
+  steward: CNCF
+  portability: Does the receiver preserve event attributes?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: scheduling-workflows

@@ -11,7 +11,12 @@ licenses:
   identifier: null
   verification: unverified
   note: MIT ([repo](https://github.com/vercel-labs/agent-eval), per Codex review 2026-11-07).
-self_hostable: unknown
+directory:
+  section: implementations
+  terms: MIT
+  steward: Vercel Labs
+  portability: Can the evaluations run on local Docker?
+self_hostable: 'yes'
 last_reviewed: null
 use_cases:
 - id: observability-evals

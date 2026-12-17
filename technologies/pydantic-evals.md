@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: MIT, as part of the pydantic-ai repo ([repo](https://github.com/pydantic/pydantic-ai)).
+directory:
+  section: implementations
+  terms: MIT
+  steward: Pydantic
+  portability: Are test cases usable outside this framework?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: MIT ([repo](https://github.com/docker/mcp-gateway)).
+directory:
+  section: implementations
+  terms: MIT
+  steward: Docker
+  portability: Can server profiles move to another gateway?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

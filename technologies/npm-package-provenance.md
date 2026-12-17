@@ -12,6 +12,11 @@ licenses:
   identifier: null
   verification: unverified
   note: To confirm before use.
+directory:
+  section: pending
+  terms: Unknown
+  steward: Unknown
+  portability: Which registries can verify the same build?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

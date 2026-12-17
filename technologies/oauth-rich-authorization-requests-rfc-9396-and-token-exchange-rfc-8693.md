@@ -12,7 +12,12 @@ licenses:
   identifier: null
   verification: unverified
   note: IETF Trust and BCP 78; extracted code Revised BSD ([RFC 9396](https://datatracker.ietf.org/doc/html/rfc9396), [RFC 8693](https://datatracker.ietf.org/doc/rfc8693/), per Codex review 2026-11-07).
-self_hostable: unknown
+directory:
+  section: standards
+  terms: IETF terms
+  steward: IETF
+  portability: Does the next issuer preserve the requested scope?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: identity-authentication

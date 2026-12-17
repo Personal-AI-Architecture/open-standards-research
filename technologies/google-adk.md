@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache 2.0 ([repo](https://github.com/google/adk-python)).
+directory:
+  section: implementations
+  terms: Apache-2.0
+  steward: Google
+  portability: Will the same skills load in another framework?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

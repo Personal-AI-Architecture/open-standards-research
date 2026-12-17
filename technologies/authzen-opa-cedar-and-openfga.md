@@ -12,6 +12,11 @@ licenses:
   identifier: null
   verification: unverified
   note: 'AuthZEN: spec license not confirmed. OPA, Cedar and OpenFGA: Apache 2.0 ([OPA](https://github.com/open-policy-agent/opa), [Cedar](https://github.com/cedar-policy/cedar), [OpenFGA](https://github.com/openfga/openfga)).'
+directory:
+  section: standards
+  terms: AuthZEN terms unknown, engines Apache-2.0
+  steward: OpenID Foundation (AuthZEN)
+  portability: Can policy decisions survive an engine swap?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

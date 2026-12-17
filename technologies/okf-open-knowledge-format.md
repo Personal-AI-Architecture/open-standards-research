@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Not confirmed. No official repo link was recorded in the pack, so it was not looked up.
+directory:
+  section: pending
+  terms: Unknown
+  steward: Unknown
+  portability: Can a second independent reader import the files?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

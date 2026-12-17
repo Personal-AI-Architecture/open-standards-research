@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Not confirmed; the docs say open source, but the server repo was not found.
+directory:
+  section: pending
+  terms: Server license unknown
+  steward: Unknown
+  portability: Can you move entitlements away from Stripe?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

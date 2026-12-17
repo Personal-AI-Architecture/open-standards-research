@@ -12,7 +12,12 @@ licenses:
   identifier: null
   verification: unverified
   note: An IETF RFC. Copyright is held by the IETF Trust and the authors under the IETF legal provisions, and code parts must carry the Revised BSD License text ([RFC page](https://www.rfc-editor.org/info/rfc9700)).
-self_hostable: unknown
+directory:
+  section: standards
+  terms: IETF terms
+  steward: IETF
+  portability: Which safeguards require provider support?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: identity-authentication

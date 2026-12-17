@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: MIT ([repo](https://github.com/pydantic/pydantic-ai)).
+directory:
+  section: implementations
+  terms: MIT
+  steward: Pydantic
+  portability: Can the same tool definitions work in another runtime?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

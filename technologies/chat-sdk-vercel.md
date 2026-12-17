@@ -12,6 +12,11 @@ licenses:
   identifier: null
   verification: unverified
   note: MIT ([repo](https://github.com/vercel/chat)).
+directory:
+  section: implementations
+  terms: MIT
+  steward: Vercel
+  portability: Which actions depend on the chat platform?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

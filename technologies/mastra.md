@@ -11,7 +11,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache-2.0 core; enterprise directories use a separate license ([repo](https://github.com/mastra-ai/mastra), per Codex review 2026-11-07).
-self_hostable: unknown
+directory:
+  section: implementations
+  terms: Apache-2.0 core, enterprise separate
+  steward: Mastra maintainers
+  portability: Which workflows depend on enterprise features?
+self_hostable: 'yes'
 last_reviewed: null
 use_cases:
 - id: agent-frameworks

@@ -11,7 +11,12 @@ licenses:
   identifier: null
   verification: unverified
   note: W3C Recommendation with royalty-free patent commitments ([spec](https://www.w3.org/TR/webauthn-3/), per Codex review 2026-11-07).
-self_hostable: unknown
+directory:
+  section: standards
+  terms: W3C patent policy, license unchecked
+  steward: W3C
+  portability: Can the owner sign in after switching devices?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: identity-authentication

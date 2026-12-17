@@ -12,7 +12,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Open IETF standards, free to implement; software licenses depend on the library used.
-self_hostable: unknown
+directory:
+  section: standards
+  terms: IETF terms
+  steward: IETF
+  portability: Can the owner revoke tokens after switching clients?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: identity-authentication

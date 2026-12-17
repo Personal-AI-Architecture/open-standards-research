@@ -13,7 +13,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Elastic License 2.0, which bars offering a hosted service built on much of its function. Gated on a license review for hosting ([repo](https://github.com/NangoHQ/nango)). Nango Cloud is a paid service.
-self_hostable: unknown
+directory:
+  section: alternatives
+  terms: Elastic License 2.0
+  steward: Nango
+  portability: Which connections require the hosted service?
+self_hostable: 'partial'
 last_reviewed: null
 use_cases:
 - id: tools-connections

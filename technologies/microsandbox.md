@@ -12,7 +12,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache 2.0 ([repo](https://github.com/superradcompany/microsandbox)). The cloud service is a paid proprietary service.
-self_hostable: unknown
+directory:
+  section: implementations
+  terms: Apache-2.0 runtime, cloud separate
+  steward: Super Rad Company
+  portability: Does the new server support KVM?
+self_hostable: 'yes'
 last_reviewed: null
 use_cases:
 - id: sandboxes-execution

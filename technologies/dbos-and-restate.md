@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: DBOS Python library is MIT ([repo](https://github.com/dbos-inc/dbos-transact-py)). Restate's server is BSL 1.1 with an extra use grant that bars using it for a public Restate platform service, meaning a managed service where third parties register and run their own deployments ([license](https://github.com/restatedev/restate/blob/main/LICENSE)). Restate needs a license review for BrainDrive's hosting design before any use.
+directory:
+  section: pending
+  terms: DBOS Python MIT, Restate BSL 1.1
+  steward: DBOS and Restate
+  portability: Which server uses require a separate license?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

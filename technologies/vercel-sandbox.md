@@ -12,7 +12,12 @@ licenses:
   identifier: null
   verification: unverified
   note: The SDK and CLI repo is Apache 2.0; the hosted sandbox is a proprietary service ([repo](https://github.com/vercel/sandbox)).
-self_hostable: unknown
+directory:
+  section: alternatives
+  terms: Proprietary service, Apache-2.0 SDK
+  steward: Vercel
+  portability: Can the same workload run on a different sandbox?
+self_hostable: 'no'
 last_reviewed: null
 use_cases:
 - id: sandboxes-execution

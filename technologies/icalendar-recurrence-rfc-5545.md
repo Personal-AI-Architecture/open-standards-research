@@ -11,7 +11,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Not confirmed for this RFC. IETF RFCs fall under the IETF Trust's legal provisions ([RFC page](https://www.rfc-editor.org/info/rfc5545)).
-self_hostable: unknown
+directory:
+  section: standards
+  terms: IETF terms, scope unchecked
+  steward: IETF
+  portability: Will the schedule survive a time zone change?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: scheduling-workflows

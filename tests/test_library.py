@@ -104,3 +104,49 @@ class LibraryTest(unittest.TestCase):
         for key in ['stripe', 'docker']:
             row = next(r for r in rows if r['id'] == key)
             self.assertEqual(len({u['braindrive_status'] for u in row['use_cases']}), 2)
+
+    def test_directory_validation(self):
+        for edit in [dict(section='sponsored'), dict(steward='  '), dict(terms='a|b'),
+                     dict(portability='one\ntwo')]:
+            with self.subTest(edit=edit), self.assertRaises(ValueError):
+                lib.validate(dict(self.record, directory={**self.record['directory'], **edit}))
+        with self.assertRaisesRegex(ValueError, 'require sources'):
+            lib.validate(dict(self.record, sources=[], gap='needs sources',
+                              directory={**self.record['directory'], 'section': 'standards'}))
+
+    def test_open_directory_and_complete_catalog(self):
+        out = lib.render()
+        data = json.loads(out[Path('generated/catalog.json')])['records']
+        public = out[Path('directory.md')]
+        full = out[Path('catalog.md')]
+        for d in data:
+            link = f"]({d['path']})"
+            self.assertEqual(public.count(link), int(d['directory']['section'] in lib.OPEN_SECTIONS))
+            self.assertEqual(full.count(link), 1 + len(d['use_cases']))
+        self.assertNotIn('1Password', public)
+        self.assertIn('Thou (Block)', public.split('## Emerging open specifications')[1]
+                      .split('## Open-source implementations')[0])
+        self.assertIn('Proprietary service, MIT SDKs †', full)
+        self.assertIn('directory classification', out[Path('review.md')])
+
+    def test_catalog_and_topics_order(self):
+        out = lib.render()
+        data = json.loads(out[Path('generated/catalog.json')])['records']
+        order = ['standards', 'emerging', 'implementations', 'alternatives', 'pending']
+        expected = sorted(data, key=lambda d: (order.index(d['directory']['section']), d['name'].casefold()))
+        self.assertEqual([d['id'] for d in data], [d['id'] for d in expected])
+        for cat in [None, *lib.VOC['categories']]:
+            path = Path('categories', cat + '.md') if cat else Path('catalog.md')
+            records = [d for d in expected if not cat or cat in d['categories']]
+            positions = [out[path].index(d['path']) for d in records]
+            self.assertEqual(positions, sorted(positions), cat)
+            if '1password' in [d['id'] for d in records]:
+                self.assertLess(out[path].index('## Commercial and proprietary alternatives'),
+                                out[path].index('1Password'))
+
+    def test_legacy_record_without_section_stays_out_of_directory(self):
+        del self.record['directory']
+        self.path.write_text('---\n' + yaml.safe_dump(self.record) + '---\n<!-- view -->\n<!-- end -->')
+        out = lib.render()
+        self.assertNotIn('technologies/polar.md', out[Path('directory.md')])
+        self.assertIn('technologies/polar.md', out[Path('catalog.md')].split('## Pending classification')[1])

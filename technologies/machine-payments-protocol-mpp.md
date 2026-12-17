@@ -13,7 +13,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Not confirmed.
-self_hostable: unknown
+directory:
+  section: emerging
+  terms: Unknown
+  steward: Stripe and Tempo (authors)
+  portability: Can another payment provider honor the same request?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: ai-communication

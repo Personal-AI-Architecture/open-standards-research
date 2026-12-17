@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: To confirm before use.
+directory:
+  section: alternatives
+  terms: Service terms unchecked
+  steward: Cloudflare
+  portability: Can you keep the same endpoints when changing tunnels?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

@@ -11,7 +11,12 @@ licenses:
   identifier: null
   verification: unverified
   note: MCP and Agentic AI Foundation specification licensing (not independently verified) ([spec](https://tasks.extensions.modelcontextprotocol.io/)).
-self_hostable: unknown
+directory:
+  section: standards
+  terms: Check revision
+  steward: MCP project
+  portability: Can another client resume tracking a task?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: scheduling-workflows

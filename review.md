@@ -1,30 +1,42 @@
 # Evidence review queue
 Start with [missing reports](migration.md). Run the dated audit for stale reviews.
-- [1Password](technologies/1password.md) — review date, license scope, identity-authentication research
 - [A2A (Agent2Agent)](technologies/a2a-agent2agent.md) — review date, license scope, ai-communication research
 - [A2UI (Google)](technologies/a2ui-google.md) — review date, license scope, interactive-apps research
 - [Adaptive Cards](technologies/adaptive-cards.md) — review date, license scope, interactive-apps research
 - [AG-UI](technologies/ag-ui.md) — review date, license scope, interactive-apps research
-- [Agent Eval (Vercel Labs)](technologies/agent-eval-vercel-labs.md) — review date, license scope, observability-evals research
 - [Agent Plugins 1.0](technologies/agent-plugins-10.md) — review date, license scope, skills-plugins research, skills-plugins braindrive
 - [Agent Skills](technologies/agent-skills.md) — review date, license scope, skills-plugins research, skills-plugins braindrive
+- [AsyncAPI v3.1](technologies/asyncapi-v31.md) — review date, license scope, scheduling-workflows research
+- [AuthZEN, OPA, Cedar and OpenFGA](technologies/authzen-opa-cedar-and-openfga.md) — review date, license scope, permissions-security research
+- [CloudEvents](technologies/cloudevents.md) — review date, license scope, scheduling-workflows research
+- [iCalendar recurrence (RFC 5545)](technologies/icalendar-recurrence-rfc-5545.md) — review date, license scope, scheduling-workflows research
+- [MCP (Model Context Protocol)](technologies/mcp.md) — review date, license scope, tools-connections research, tools-connections braindrive
+- [MCP Apps](technologies/mcp-apps.md) — review date, license scope, interactive-apps research, interactive-apps braindrive
+- [MCP authorization](technologies/mcp-authorization.md) — review date, license scope, tools-connections research
+- [MCP Tasks extension](technologies/mcp-tasks-extension.md) — review date, license scope, scheduling-workflows research
+- [MCPB signing (.mcpb bundles)](technologies/mcpb-signing-mcpb-bundles.md) — review date, license scope, skills-plugins research
+- [Nostr](technologies/nostr.md) — review date, license scope, ai-communication research
+- [OAuth for native apps (RFC 8252)](technologies/oauth-for-native-apps-rfc-8252.md) — review date, license scope, identity-authentication research, identity-authentication braindrive
+- [OAuth Rich Authorization Requests (RFC 9396) and Token Exchange (RFC 8693)](technologies/oauth-rich-authorization-requests-rfc-9396-and-token-exchange-rfc-8693.md) — review date, license scope, identity-authentication research
+- [OAuth security best practice (RFC 9700)](technologies/oauth-security-best-practice-rfc-9700.md) — review date, license scope, identity-authentication research, identity-authentication braindrive
+- [OIDC (OpenID Connect)](technologies/oidc-openid-connect.md) — review date, license scope, identity-authentication research
+- [Open Agent Spec (Oracle)](technologies/open-agent-spec-oracle.md) — review date, license scope, agent-frameworks research, agent-frameworks braindrive
+- [OpenTelemetry](technologies/opentelemetry.md) — review date, license scope, observability-evals research
+- [SBOM formats (CycloneDX and SPDX)](technologies/sbom-formats-cyclonedx-and-spdx.md) — review date, license scope, permissions-security research
+- [SLSA](technologies/slsa.md) — review date, license scope, permissions-security research
+- [The Update Framework (TUF)](technologies/the-update-framework-tuf.md) — review date, license scope, permissions-security research
+- [Token revocation (RFC 7009) and DPoP (RFC 9449)](technologies/token-revocation-rfc-7009-and-dpop-rfc-9449.md) — review date, license scope, identity-authentication research
+- [WebAuthn Level 3 (passkeys)](technologies/webauthn-level-3-passkeys.md) — review date, license scope, identity-authentication research
+- [in-toto](technologies/in-toto.md) — review date, license scope, permissions-security research
+- [Machine Payments Protocol (MPP)](technologies/machine-payments-protocol-mpp.md) — review date, license scope, ai-communication research
+- [Agent Eval (Vercel Labs)](technologies/agent-eval-vercel-labs.md) — review date, license scope, observability-evals research
 - [agent-browser and agent-desktop (Vercel Labs)](technologies/agent-browser-and-agent-desktop-vercel-labs.md) — review date, license scope, tools-connections research
 - [agentgateway](technologies/agentgateway.md) — review date, license scope, tools-connections research
 - [AI SDK 7 HarnessAgent (Vercel)](technologies/ai-sdk-7-harnessagent-vercel.md) — review date, license scope, agent-frameworks research
 - [AI SDK UI (Vercel)](technologies/ai-sdk-ui-vercel.md) — review date, license scope, interactive-apps research
-- [AsyncAPI v3.1](technologies/asyncapi-v31.md) — review date, license scope, scheduling-workflows research
-- [AuthZEN, OPA, Cedar and OpenFGA](technologies/authzen-opa-cedar-and-openfga.md) — review date, license scope, permissions-security research
-- [Autumn](technologies/autumn.md) — review date, license scope
 - [basic-memory](technologies/basic-memory.md) — review date, license scope, memory-storage research
 - [Chat SDK (Vercel)](technologies/chat-sdk-vercel.md) — review date, license scope, tools-connections research
-- [Claude Agent SDK](technologies/claude-agent-sdk.md) — review date, license scope, agent-frameworks research
-- [Claude Code (wrapping)](technologies/claude-code-wrapping.md) — review date, license scope, agent-frameworks research
-- [Claude Managed Agents](technologies/claude-managed-agents.md) — review date, license scope, agent-frameworks research
-- [Claude plugin manifest](technologies/claude-plugin-manifest.md) — review date, license scope, skills-plugins research
-- [CloudEvents](technologies/cloudevents.md) — review date, license scope, scheduling-workflows research
-- [Cloudflare Tunnel](technologies/cloudflare-tunnel.md) — review date, license scope, hosting-deployment research
 - [CrewAI](technologies/crewai.md) — review date, license scope
-- [DBOS and Restate](technologies/dbos-and-restate.md) — review date, license scope, scheduling-workflows research
 - [Docker (with OCI and sandbox providers)](technologies/docker.md) — review date, license scope, deployment research, untrusted-code research
 - [Docker MCP Gateway](technologies/docker-mcp-gateway.md) — review date, license scope, tools-connections research
 - [durable-harness (Vercel Labs)](technologies/durable-harness-vercel-labs.md) — review date, license scope, agent-frameworks research
@@ -33,65 +45,53 @@ Start with [missing reports](migration.md). Run the dated audit for stale review
 - [fx / libfx (Vercel Labs)](technologies/fx-libfx-vercel-labs.md) — review date, license scope, agent-frameworks research
 - [Google ADK](technologies/google-adk.md) — review date, license scope
 - [IBM ContextForge](technologies/ibm-contextforge.md) — review date, license scope, tools-connections research
-- [iCalendar recurrence (RFC 5545)](technologies/icalendar-recurrence-rfc-5545.md) — review date, license scope, scheduling-workflows research
-- [in-toto](technologies/in-toto.md) — review date, license scope, permissions-security research
 - [Inspect AI](technologies/inspect-ai.md) — review date, license scope, observability-evals research
 - [json-render (Vercel Labs)](technologies/json-render-vercel-labs.md) — review date, license scope, interactive-apps research
 - [just-secrets (Vercel Labs)](technologies/just-secrets-vercel-labs.md) — review date, license scope, identity-authentication research
 - [Kill Bill](technologies/kill-bill.md) — review date, license scope
 - [Lago](technologies/lago.md) — review date, license scope
 - [LangGraph](technologies/langgraph.md) — review date, license scope
-- [Machine Payments Protocol (MPP)](technologies/machine-payments-protocol-mpp.md) — review date, license scope, ai-communication research
 - [Mastra](technologies/mastra.md) — review date, license scope, agent-frameworks research
-- [MCP (Model Context Protocol)](technologies/mcp.md) — review date, license scope, tools-connections research, tools-connections braindrive
-- [MCP Apps](technologies/mcp-apps.md) — review date, license scope, interactive-apps research, interactive-apps braindrive
-- [MCP authorization](technologies/mcp-authorization.md) — review date, license scope, tools-connections research
 - [MCP reference servers (Filesystem and Git)](technologies/mcp-reference-servers-filesystem-and-git.md) — review date, license scope, memory-storage research
 - [MCP Registry and tool listing standards](technologies/mcp-registry-and-tool-listing-standards.md) — review date, license scope, discovery-distribution research
 - [MCP SDKs (TypeScript and Python)](technologies/mcp-sdks-typescript-and-python.md) — review date, license scope, tools-connections research
-- [MCP Tasks extension](technologies/mcp-tasks-extension.md) — review date, license scope, scheduling-workflows research
 - [MCP-UI](technologies/mcp-ui.md) — review date, license scope, interactive-apps research
-- [MCPB signing (.mcpb bundles)](technologies/mcpb-signing-mcpb-bundles.md) — review date, license scope, skills-plugins research
-- [Metronome (Stripe usage-based billing)](technologies/metronome.md) — review date, license scope
 - [microsandbox](technologies/microsandbox.md) — review date, license scope, sandboxes-execution research
 - [Microsoft Agent Framework](technologies/microsoft-agent-framework.md) — review date, license scope
-- [Nango](technologies/nango.md) — review date, license scope, tools-connections research
-- [Nostr](technologies/nostr.md) — review date, license scope, ai-communication research
-- [npm package provenance](technologies/npm-package-provenance.md) — review date, license scope, permissions-security research
-- [OAuth for native apps (RFC 8252)](technologies/oauth-for-native-apps-rfc-8252.md) — review date, license scope, identity-authentication research, identity-authentication braindrive
-- [OAuth Rich Authorization Requests (RFC 9396) and Token Exchange (RFC 8693)](technologies/oauth-rich-authorization-requests-rfc-9396-and-token-exchange-rfc-8693.md) — review date, license scope, identity-authentication research
-- [OAuth security best practice (RFC 9700)](technologies/oauth-security-best-practice-rfc-9700.md) — review date, license scope, identity-authentication research, identity-authentication braindrive
-- [OIDC (OpenID Connect)](technologies/oidc-openid-connect.md) — review date, license scope, identity-authentication research
-- [OKF (Open Knowledge Format)](technologies/okf-open-knowledge-format.md) — review date, license scope, memory-storage research
 - [Omnara](technologies/omnara.md) — review date, license scope, hosting-deployment research
-- [Open Agent Spec (Oracle)](technologies/open-agent-spec-oracle.md) — review date, license scope, agent-frameworks research, agent-frameworks braindrive
 - [Open Agents (Vercel)](technologies/open-agents-vercel.md) — review date, license scope, agent-frameworks research
 - [OpenAI Agents API and SDK](technologies/openai-agents.md) — review date, license scope
 - [OpenCode](technologies/opencode.md) — review date, license scope, agent-frameworks research
 - [OpenHands](technologies/openhands.md) — review date, license scope, agent-frameworks research
 - [OpenMeter](technologies/openmeter.md) — review date, license scope
-- [OpenTelemetry](technologies/opentelemetry.md) — review date, license scope, observability-evals research
-- [Paddle and Lemon Squeezy](technologies/paddle-and-lemon-squeezy.md) — review date, license scope
-- [Polar](technologies/polar.md) — review date, license scope
 - [Pydantic Evals](technologies/pydantic-evals.md) — review date, license scope, observability-evals research
 - [PydanticAI](technologies/pydanticai.md) — review date, license scope
-- [SBOM formats (CycloneDX and SPDX)](technologies/sbom-formats-cyclonedx-and-spdx.md) — review date, license scope, permissions-security research
 - [Sigstore cosign](technologies/sigstore-cosign.md) — review date, license scope, permissions-security research
-- [SLSA](technologies/slsa.md) — review date, license scope, permissions-security research
 - [SQLite](technologies/sqlite.md) — review date, license scope, memory-storage research
 - [Strands Agents (AWS)](technologies/strands.md) — review date, license scope
 - [Streamdown](technologies/streamdown.md) — review date, license scope, interactive-apps research
+- [Temporal](technologies/temporal.md) — review date, license scope, scheduling-workflows research
+- [UniBee](technologies/unibee.md) — review date, license scope
+- [Vercel AI SDK (core tool and model primitives)](technologies/vercel-ai-sdk-core-tool-and-model-primitives.md) — review date, license scope, models-inference research
+- [Vercel Workflow SDK](technologies/vercel-workflow-sdk.md) — review date, license scope, scheduling-workflows research
+- [1Password](technologies/1password.md) — review date, license scope, identity-authentication research
+- [Claude Agent SDK](technologies/claude-agent-sdk.md) — review date, license scope, agent-frameworks research
+- [Claude Code (wrapping)](technologies/claude-code-wrapping.md) — review date, license scope, agent-frameworks research
+- [Claude Managed Agents](technologies/claude-managed-agents.md) — review date, license scope, agent-frameworks research
+- [Claude plugin manifest](technologies/claude-plugin-manifest.md) — review date, license scope, skills-plugins research
+- [Cloudflare Tunnel](technologies/cloudflare-tunnel.md) — review date, license scope, hosting-deployment research
+- [Metronome (Stripe usage-based billing)](technologies/metronome.md) — review date, license scope
+- [Nango](technologies/nango.md) — review date, license scope, tools-connections research
+- [Paddle and Lemon Squeezy](technologies/paddle-and-lemon-squeezy.md) — review date, license scope
+- [Polar](technologies/polar.md) — review date, license scope
 - [Stripe (payments, Billing, Meters and credit grants)](technologies/stripe.md) — review date, license scope
 - [Tailscale remote access](technologies/tailscale-remote-access.md) — review date, license scope, hosting-deployment research, hosting-deployment braindrive
-- [Temporal](technologies/temporal.md) — review date, license scope, scheduling-workflows research
-- [The Update Framework (TUF)](technologies/the-update-framework-tuf.md) — review date, license scope, permissions-security research
-- [Token revocation (RFC 7009) and DPoP (RFC 9449)](technologies/token-revocation-rfc-7009-and-dpop-rfc-9449.md) — review date, license scope, identity-authentication research
-- [UniBee](technologies/unibee.md) — review date, license scope
 - [Vercel AI Gateway](technologies/vercel-ai-gateway.md) — review date, license scope, models-inference research
-- [Vercel AI SDK (core tool and model primitives)](technologies/vercel-ai-sdk-core-tool-and-model-primitives.md) — review date, license scope, models-inference research
 - [Vercel Connect](technologies/vercel-connect.md) — review date, license scope, tools-connections research
 - [Vercel MCP](technologies/vercel-mcp.md) — review date, license scope, tools-connections research
 - [Vercel Sandbox](technologies/vercel-sandbox.md) — review date, license scope, sandboxes-execution research
 - [Vercel Schedules (public beta)](technologies/vercel-schedules-public-beta.md) — review date, license scope, scheduling-workflows research
-- [Vercel Workflow SDK](technologies/vercel-workflow-sdk.md) — review date, license scope, scheduling-workflows research
-- [WebAuthn Level 3 (passkeys)](technologies/webauthn-level-3-passkeys.md) — review date, license scope, identity-authentication research
+- [Autumn](technologies/autumn.md) — directory classification, review date, license scope
+- [DBOS and Restate](technologies/dbos-and-restate.md) — directory classification, review date, license scope, scheduling-workflows research
+- [npm package provenance](technologies/npm-package-provenance.md) — directory classification, review date, license scope, permissions-security research
+- [OKF (Open Knowledge Format)](technologies/okf-open-knowledge-format.md) — directory classification, review date, license scope, memory-storage research

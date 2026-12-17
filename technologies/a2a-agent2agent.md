@@ -11,7 +11,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache 2.0 ([repo](https://github.com/a2aproject/A2A)).
-self_hostable: unknown
+directory:
+  section: standards
+  terms: Apache-2.0
+  steward: Linux Foundation
+  portability: Can a second client discover and call the same agent?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: ai-communication

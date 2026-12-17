@@ -13,6 +13,11 @@ licenses:
   identifier: null
   verification: unverified
   note: The framework is MIT; the managed platform has separate terms ([repo](https://github.com/langchain-ai/langgraph)).
+directory:
+  section: implementations
+  terms: MIT framework, hosted terms separate
+  steward: LangChain
+  portability: Can another runtime read the checkpoints?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

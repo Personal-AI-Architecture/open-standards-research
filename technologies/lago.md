@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: AGPL-3.0 for the platform; SDKs and MCP server are MIT. Fine if only BrainDrive hosts it, a poor fit to ship inside owner installs.
+directory:
+  section: implementations
+  terms: AGPL-3.0 platform, MIT SDKs
+  steward: Lago
+  portability: Can another system reproduce invoices from usage data?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

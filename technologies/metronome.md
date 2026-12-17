@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Proprietary. Pricing not confirmed; sales-gated.
+directory:
+  section: alternatives
+  terms: Proprietary service
+  steward: Stripe
+  portability: Can you move price schedules and prepaid balances?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

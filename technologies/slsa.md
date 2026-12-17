@@ -13,7 +13,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Community Specification License 1.0.
-self_hostable: unknown
+directory:
+  section: standards
+  terms: Community Specification License 1.0
+  steward: Linux Foundation
+  portability: Can another builder produce equivalent evidence?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: permissions-security

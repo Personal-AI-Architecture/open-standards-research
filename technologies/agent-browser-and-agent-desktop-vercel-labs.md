@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache-2.0 ([agent-browser](https://github.com/vercel-labs/agent-browser), [agent-desktop](https://github.com/vercel-labs/agent-desktop), per Codex review 2026-11-07).
+directory:
+  section: implementations
+  terms: Apache-2.0
+  steward: Vercel Labs
+  portability: Which actions depend on a particular desktop?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

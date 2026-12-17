@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: To confirm before use.
+directory:
+  section: implementations
+  terms: Open source, terms unchecked
+  steward: Community
+  portability: Does the next host support the same UI resources?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

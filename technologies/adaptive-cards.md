@@ -11,7 +11,12 @@ licenses:
   identifier: null
   verification: unverified
   note: MIT ([repo](https://github.com/microsoft/AdaptiveCards), read 2026-11-09).
-self_hostable: unknown
+directory:
+  section: standards
+  terms: MIT
+  steward: Microsoft
+  portability: Which card actions depend on the host?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: interactive-apps
