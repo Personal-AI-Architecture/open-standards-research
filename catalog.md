@@ -1,10 +1,10 @@
-# Full research catalog · 96 entries
+# Full research catalog · 99 entries
 
 [Open directory](directory.md) · [Browse by problem](README.md#browse-by-problem) · [Review queue](review.md)
 
 We prioritize open standards and software that let owners switch providers and keep their data. We research proprietary alternatives to understand dependencies and gaps in open options. Inclusion does not imply endorsement.
 
-[Open standards and protocols (27)](#open-standards-and-protocols) · [Emerging open specifications (3)](#emerging-open-specifications) · [Open-source implementations (45)](#open-source-implementations) · [Commercial and proprietary alternatives (17)](#commercial-and-proprietary-alternatives) · [Pending classification (4)](#pending-classification)
+[Open standards and protocols (30)](#open-standards-and-protocols) · [Emerging open specifications (3)](#emerging-open-specifications) · [Open-source implementations (45)](#open-source-implementations) · [Commercial and proprietary alternatives (17)](#commercial-and-proprietary-alternatives) · [Pending classification (4)](#pending-classification)
 
 Entries are alphabetical within each section. License notes marked † come from earlier research and still need verification. Stewardship reflects the linked records. [How to read the tables](methodology.md#directory-sections)
 
@@ -33,11 +33,14 @@ Entries are alphabetical within each section. License notes marked † come from
 | [OAuth security best practice (RFC 9700)](technologies/oauth-security-best-practice-rfc-9700.md) | IETF terms † | IETF | N/A | Which safeguards require provider support? |
 | [OIDC (OpenID Connect)](technologies/oidc-openid-connect.md) | Unknown | OpenID Foundation | N/A | How are accounts matched after an issuer change? |
 | [Open Agent Spec (Oracle)](technologies/open-agent-spec-oracle.md) | Apache-2.0 † | Oracle | N/A | Can a second runtime execute the same agent? |
+| [Open Badges 3.0](technologies/open-badges.md) | 1EdTech specification license | 1EdTech Consortium | N/A | Can a learner export a signed badge and have another app check the achievement and recipient? |
 | [OpenTelemetry](technologies/opentelemetry.md) | Apache-2.0 (spec) † | CNCF | N/A | Can you switch collectors without losing traces? |
 | [SBOM formats (CycloneDX and SPDX)](technologies/sbom-formats-cyclonedx-and-spdx.md) | CycloneDX Apache-2.0, SPDX unchecked † | OWASP and Ecma (CycloneDX) | N/A | Which fields survive format conversion? |
+| [Selective Disclosure for JSON Web Tokens (SD-JWT)](technologies/sd-jwt.md) | IETF Trust provisions | IETF | N/A | Can another verifier check just the result and tell the learner which identifiers remain visible? |
 | [SLSA](technologies/slsa.md) | Community Specification License 1.0 † | Linux Foundation | N/A | Can another builder produce equivalent evidence? |
 | [The Update Framework (TUF)](technologies/the-update-framework-tuf.md) | Community Specification License † | CNCF | N/A | Who controls the keys when the update host changes? |
 | [Token revocation (RFC 7009) and DPoP (RFC 9449)](technologies/token-revocation-rfc-7009-and-dpop-rfc-9449.md) | IETF terms † | IETF | N/A | Can the owner revoke tokens after switching clients? |
+| [W3C Verifiable Credentials Data Model 2.0](technologies/verifiable-credentials.md) | W3C permissive document license | W3C | N/A | Can a second app verify an exported credential after the first wallet closes? |
 | [WebAuthn Level 3 (passkeys)](technologies/webauthn-level-3-passkeys.md) | W3C patent policy, license unchecked † | W3C | N/A | Can the owner sign in after switching devices? |
 
 <details>
@@ -66,11 +69,14 @@ Entries are alphabetical within each section. License notes marked † come from
 | [OAuth security best practice (RFC 9700)](technologies/oauth-security-best-practice-rfc-9700.md) | standard | identity-authentication | unknown | unknown | Unknown |
 | [OIDC (OpenID Connect)](technologies/oidc-openid-connect.md) | standard | identity-authentication | unknown | candidate | Unknown |
 | [Open Agent Spec (Oracle)](technologies/open-agent-spec-oracle.md) | specification | agent-frameworks | unknown | unknown | Unknown |
+| [Open Badges 3.0](technologies/open-badges.md) | standard | portable-achievements | prototyped | watching | 2026-12-17 |
 | [OpenTelemetry](technologies/opentelemetry.md) | standard | observability-evals | unknown | candidate | Unknown |
 | [SBOM formats (CycloneDX and SPDX)](technologies/sbom-formats-cyclonedx-and-spdx.md) | specification | permissions-security | unknown | candidate | Unknown |
+| [Selective Disclosure for JSON Web Tokens (SD-JWT)](technologies/sd-jwt.md) | standard | share-a-result | prototyped | watching | 2026-12-17 |
 | [SLSA](technologies/slsa.md) | specification, framework | permissions-security | unknown | candidate | Unknown |
 | [The Update Framework (TUF)](technologies/the-update-framework-tuf.md) | tool | permissions-security | unknown | candidate | Unknown |
 | [Token revocation (RFC 7009) and DPoP (RFC 9449)](technologies/token-revocation-rfc-7009-and-dpop-rfc-9449.md) | standard | identity-authentication | unknown | candidate | Unknown |
+| [W3C Verifiable Credentials Data Model 2.0](technologies/verifiable-credentials.md) | standard | portable-claims | compared | watching | 2026-12-17 |
 | [WebAuthn Level 3 (passkeys)](technologies/webauthn-level-3-passkeys.md) | standard | identity-authentication | unknown | candidate | Unknown |
 
 </details>

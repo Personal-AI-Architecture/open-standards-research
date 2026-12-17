@@ -35,6 +35,7 @@ Entries appear alphabetically within each section. [How we classify entries](met
 
 ## Compare options
 
+- [Can I prove a skill without disclosing my full record?](comparisons/portable-credentials.md)
 - [How can I bill for usage and keep a direct customer relationship?](comparisons/billing.md)
 - [Which runtime should run a specialist agent?](comparisons/agent-frameworks.md)
 

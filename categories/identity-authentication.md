@@ -16,7 +16,10 @@ Entries are alphabetical within each section. License notes marked † come from
 | [OAuth Rich Authorization Requests (RFC 9396) and Token Exchange (RFC 8693)](../technologies/oauth-rich-authorization-requests-rfc-9396-and-token-exchange-rfc-8693.md) | IETF terms † | IETF | N/A | Does the next issuer preserve the requested scope? |
 | [OAuth security best practice (RFC 9700)](../technologies/oauth-security-best-practice-rfc-9700.md) | IETF terms † | IETF | N/A | Which safeguards require provider support? |
 | [OIDC (OpenID Connect)](../technologies/oidc-openid-connect.md) | Unknown | OpenID Foundation | N/A | How are accounts matched after an issuer change? |
+| [Open Badges 3.0](../technologies/open-badges.md) | 1EdTech specification license | 1EdTech Consortium | N/A | Can a learner export a signed badge and have another app check the achievement and recipient? |
+| [Selective Disclosure for JSON Web Tokens (SD-JWT)](../technologies/sd-jwt.md) | IETF Trust provisions | IETF | N/A | Can another verifier check just the result and tell the learner which identifiers remain visible? |
 | [Token revocation (RFC 7009) and DPoP (RFC 9449)](../technologies/token-revocation-rfc-7009-and-dpop-rfc-9449.md) | IETF terms † | IETF | N/A | Can the owner revoke tokens after switching clients? |
+| [W3C Verifiable Credentials Data Model 2.0](../technologies/verifiable-credentials.md) | W3C permissive document license | W3C | N/A | Can a second app verify an exported credential after the first wallet closes? |
 | [WebAuthn Level 3 (passkeys)](../technologies/webauthn-level-3-passkeys.md) | W3C patent policy, license unchecked † | W3C | N/A | Can the owner sign in after switching devices? |
 
 <details>
@@ -29,7 +32,10 @@ Entries are alphabetical within each section. License notes marked † come from
 | [OAuth Rich Authorization Requests (RFC 9396) and Token Exchange (RFC 8693)](../technologies/oauth-rich-authorization-requests-rfc-9396-and-token-exchange-rfc-8693.md) | standard | identity-authentication | unknown | candidate | Unknown |
 | [OAuth security best practice (RFC 9700)](../technologies/oauth-security-best-practice-rfc-9700.md) | standard | identity-authentication | unknown | unknown | Unknown |
 | [OIDC (OpenID Connect)](../technologies/oidc-openid-connect.md) | standard | identity-authentication | unknown | candidate | Unknown |
+| [Open Badges 3.0](../technologies/open-badges.md) | standard | portable-achievements | prototyped | watching | 2026-12-17 |
+| [Selective Disclosure for JSON Web Tokens (SD-JWT)](../technologies/sd-jwt.md) | standard | share-a-result | prototyped | watching | 2026-12-17 |
 | [Token revocation (RFC 7009) and DPoP (RFC 9449)](../technologies/token-revocation-rfc-7009-and-dpop-rfc-9449.md) | standard | identity-authentication | unknown | candidate | Unknown |
+| [W3C Verifiable Credentials Data Model 2.0](../technologies/verifiable-credentials.md) | standard | portable-claims | compared | watching | 2026-12-17 |
 | [WebAuthn Level 3 (passkeys)](../technologies/webauthn-level-3-passkeys.md) | standard | identity-authentication | unknown | candidate | Unknown |
 
 </details>
