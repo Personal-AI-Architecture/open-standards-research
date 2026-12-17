@@ -1148,6 +1148,82 @@
     },
     {
       "categories": [
+        "identity-authentication"
+      ],
+      "directory": {
+        "portability": "Can a learner export a signed badge and have another app check the achievement and recipient?",
+        "section": "standards",
+        "steward": "1EdTech Consortium",
+        "terms": "1EdTech specification license"
+      },
+      "id": "open-badges",
+      "last_reviewed": "2026-12-17",
+      "licenses": [
+        {
+          "identifier": "1EdTech Specification Document License",
+          "note": "1EdTech grants royalty-free implementation rights under conditions including attribution. Its license restricts changes to the specification. Certification is separate.",
+          "scope": "Open Badges specification and implementation grant",
+          "verification": "verified"
+        }
+      ],
+      "name": "Open Badges 3.0",
+      "path": "technologies/open-badges.md",
+      "self_hostable": "not-applicable",
+      "sources": [
+        {
+          "accessed": "2026-12-17",
+          "id": "specification",
+          "url": "https://www.imsglobal.org/spec/ob/v3p0/"
+        },
+        {
+          "accessed": "2026-12-17",
+          "id": "schema",
+          "url": "https://purl.imsglobal.org/spec/ob/v3p0/schema/json/ob_v3p0_achievementcredential_schema.json"
+        },
+        {
+          "accessed": "2026-12-17",
+          "id": "certification",
+          "url": "https://standards.1edtech.org/open-badges/specifications/standards/v3p0/cert"
+        },
+        {
+          "accessed": "2026-12-17",
+          "id": "license",
+          "url": "https://www.1edtech.org/standards/specification-license"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/portable-credentials.md"
+        },
+        {
+          "id": "trial",
+          "url": "../experiments/portable-credentials.md"
+        }
+      ],
+      "summary": "A standard for a signed record of one achievement, including who earned it, who awarded it and what the learner had to do.",
+      "types": [
+        "standard"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "specification",
+            "schema",
+            "certification",
+            "comparison",
+            "trial"
+          ],
+          "id": "portable-achievements",
+          "outcome": "Local signature and schema checks passed. Wallet exchange and certification remain untested.",
+          "reason": "A synthetic badge carried the skill and criteria without a score. A second program verified the signature. Removing an optional field from the signed payload broke verification even though it still passed the schema check.",
+          "reconsider_when": "Try a real issuer and two independent wallets, then verify recipient identity and revocation after export.",
+          "report": "trial",
+          "research_status": "prototyped"
+        }
+      ]
+    },
+    {
+      "categories": [
         "observability-evals"
       ],
       "directory": {
@@ -1256,6 +1332,82 @@
           "reason": "A list of package contents to publish with each release. Pick one format. Building block 13. [CycloneDX](https://github.com/CycloneDX/specification), [SPDX](https://spdx.dev/use/specifications/)",
           "reconsider_when": null,
           "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "identity-authentication",
+        "permissions-security"
+      ],
+      "directory": {
+        "portability": "Can another verifier check just the result and tell the learner which identifiers remain visible?",
+        "section": "standards",
+        "steward": "IETF",
+        "terms": "IETF Trust provisions"
+      },
+      "id": "sd-jwt",
+      "last_reviewed": "2026-12-17",
+      "licenses": [
+        {
+          "identifier": "IETF Trust Legal Provisions",
+          "note": "RFC 9901 cites BCP 78 and the IETF Trust terms. Extracted code components require the Revised BSD license text. Library licenses are separate.",
+          "scope": "RFC 9901 text and extracted code components",
+          "verification": "verified"
+        }
+      ],
+      "name": "Selective Disclosure for JSON Web Tokens (SD-JWT)",
+      "path": "technologies/sd-jwt.md",
+      "self_hostable": "not-applicable",
+      "sources": [
+        {
+          "accessed": "2026-12-17",
+          "id": "rfc",
+          "url": "https://www.rfc-editor.org/rfc/rfc9901.html"
+        },
+        {
+          "accessed": "2026-12-17",
+          "id": "implementation",
+          "url": "https://github.com/openwallet-foundation-labs/identity-common-ts"
+        },
+        {
+          "accessed": "2026-12-17",
+          "id": "w3c-profile",
+          "url": "https://www.w3.org/TR/vc-jose-cose/"
+        },
+        {
+          "accessed": "2026-12-17",
+          "id": "ietf-draft",
+          "url": "https://datatracker.ietf.org/doc/html/draft-ietf-oauth-sd-jwt-vc-28"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/portable-credentials.md"
+        },
+        {
+          "id": "trial",
+          "url": "../experiments/portable-credentials.md"
+        }
+      ],
+      "summary": "A way to share selected claims from a signed token, such as a passing result while keeping the exact score private.",
+      "types": [
+        "standard"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "rfc",
+            "implementation",
+            "comparison",
+            "trial"
+          ],
+          "id": "share-a-result",
+          "outcome": "Local disclosure and tamper checks passed. The example lacked holder binding and remained linkable.",
+          "reason": "A learner shared a signed pass result while withholding a score and email. The issuer chose which fields could be withheld. The stable subject and repeated signed token still allowed correlation.",
+          "reconsider_when": "Test two independent wallets and a verifier that requires holder proof, checks the intended recipient and rejects reused challenges.",
+          "report": "trial",
+          "research_status": "prototyped"
         }
       ]
     },
@@ -1414,6 +1566,76 @@
           "reason": "Revocation could back the Gateway's access grants, if the sign-in server offers the endpoint. DPoP is optional hardening. No host support for DPoP was found. Building block 12. [RFC 7009](https://datatracker.ietf.org/doc/html/rfc7009), [RFC 9449](https://datatracker.ietf.org/doc/html/rfc9449)",
           "reconsider_when": null,
           "research_status": "unknown"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "identity-authentication"
+      ],
+      "directory": {
+        "portability": "Can a second app verify an exported credential after the first wallet closes?",
+        "section": "standards",
+        "steward": "W3C",
+        "terms": "W3C permissive document license"
+      },
+      "id": "verifiable-credentials",
+      "last_reviewed": "2026-12-17",
+      "licenses": [
+        {
+          "identifier": "W3C permissive document license",
+          "note": "The W3C permissive document license covers the specification. Wallets and verification libraries have their own terms.",
+          "scope": "W3C Recommendation",
+          "verification": "verified"
+        }
+      ],
+      "name": "W3C Verifiable Credentials Data Model 2.0",
+      "path": "technologies/verifiable-credentials.md",
+      "self_hostable": "not-applicable",
+      "sources": [
+        {
+          "accessed": "2026-12-17",
+          "id": "model",
+          "url": "https://www.w3.org/TR/vc-data-model-2.0/"
+        },
+        {
+          "accessed": "2026-12-17",
+          "id": "interoperability",
+          "url": "https://w3c.github.io/vc-data-model-2.0-test-suite/"
+        },
+        {
+          "accessed": "2026-12-17",
+          "id": "status",
+          "url": "https://www.w3.org/TR/vc-bitstring-status-list/"
+        },
+        {
+          "accessed": "2026-12-17",
+          "id": "badges",
+          "url": "https://www.imsglobal.org/spec/ob/v3p0/"
+        },
+        {
+          "id": "comparison",
+          "url": "../comparisons/portable-credentials.md"
+        }
+      ],
+      "summary": "A common way to describe claims that an issuer makes about someone or something, so another application can check who signed them and whether they changed.",
+      "types": [
+        "standard"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "model",
+            "interoperability",
+            "status",
+            "badges",
+            "comparison"
+          ],
+          "id": "portable-claims",
+          "reason": "An owner could keep the original credential and use another verifier. The receiver still needs compatible proof support, a trusted issuer key and a way to check status when applicable.",
+          "reconsider_when": "Test an export between independent wallets after removing access to the original wallet, including an unavailable status service.",
+          "research_status": "compared"
         }
       ]
     },
