@@ -4,7 +4,7 @@
 
 Start with a format you can implement or code you can run. The full catalog also covers commercial services and records awaiting classification.
 
-[Open standards and protocols (30)](#open-standards-and-protocols) · [Emerging open specifications (3)](#emerging-open-specifications) · [Open-source implementations (45)](#open-source-implementations)
+[Open standards and protocols (31)](#open-standards-and-protocols) · [Emerging open specifications (4)](#emerging-open-specifications) · [Open-source implementations (45)](#open-source-implementations)
 
 Entries are alphabetical within each section. License notes marked † come from earlier research and still need verification. Stewardship reflects the linked records. [How to read the tables](methodology.md#directory-sections)
 
@@ -38,6 +38,7 @@ Entries are alphabetical within each section. License notes marked † come from
 | [SBOM formats (CycloneDX and SPDX)](technologies/sbom-formats-cyclonedx-and-spdx.md) | CycloneDX Apache-2.0, SPDX unchecked † | OWASP and Ecma (CycloneDX) | N/A | Which fields survive format conversion? |
 | [Selective Disclosure for JSON Web Tokens (SD-JWT)](technologies/sd-jwt.md) | IETF Trust provisions | IETF | N/A | Can another verifier check just the result and tell the learner which identifiers remain visible? |
 | [SLSA](technologies/slsa.md) | Community Specification License 1.0 † | Linux Foundation | N/A | Can another builder produce equivalent evidence? |
+| [SPIFFE, SPIRE and IETF WIMSE](technologies/spiffe-spire-and-ietf-wimse.md) | Apache-2.0 (SPIFFE and SPIRE), IETF Trust terms (WIMSE draft) | SPIFFE and SPIRE projects (CNCF), IETF WIMSE working group | Yes | Can a new issuer preserve SPIFFE IDs and trust bundles without changes to the apps? |
 | [The Update Framework (TUF)](technologies/the-update-framework-tuf.md) | Community Specification License † | CNCF | N/A | Who controls the keys when the update host changes? |
 | [Token revocation (RFC 7009) and DPoP (RFC 9449)](technologies/token-revocation-rfc-7009-and-dpop-rfc-9449.md) | IETF terms † | IETF | N/A | Can the owner revoke tokens after switching clients? |
 | [W3C Verifiable Credentials Data Model 2.0](technologies/verifiable-credentials.md) | W3C permissive document license | W3C | N/A | Can a second app verify an exported credential after the first wallet closes? |
@@ -50,6 +51,7 @@ Entries are alphabetical within each section. License notes marked † come from
 | [in-toto](technologies/in-toto.md) | Apache-2.0 (attestations) | CNCF | N/A | Can another verifier read the signed claim? |
 | [Machine Payments Protocol (MPP)](technologies/machine-payments-protocol-mpp.md) | Unknown | Stripe and Tempo (authors) | N/A | Can another payment provider honor the same request? |
 | [Thou (Block)](technologies/thou.md) | Apache-2.0 | Block | Yes | Will a second agent honor rejected memories and restrictions? |
+| [Workload Authorization Grant (WAG)](technologies/workload-authorization-grant-wag.md) | IETF Trust provisions | Individual Internet-Draft authors | Partial | Will another service trust an identity provider the owner runs or chooses? |
 
 ## Open-source implementations
 

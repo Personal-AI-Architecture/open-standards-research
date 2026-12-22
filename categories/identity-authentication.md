@@ -18,6 +18,7 @@ Entries are alphabetical within each section. License notes marked † come from
 | [OIDC (OpenID Connect)](../technologies/oidc-openid-connect.md) | Unknown | OpenID Foundation | N/A | How are accounts matched after an issuer change? |
 | [Open Badges 3.0](../technologies/open-badges.md) | 1EdTech specification license | 1EdTech Consortium | N/A | Can a learner export a signed badge and have another app check the achievement and recipient? |
 | [Selective Disclosure for JSON Web Tokens (SD-JWT)](../technologies/sd-jwt.md) | IETF Trust provisions | IETF | N/A | Can another verifier check just the result and tell the learner which identifiers remain visible? |
+| [SPIFFE, SPIRE and IETF WIMSE](../technologies/spiffe-spire-and-ietf-wimse.md) | Apache-2.0 (SPIFFE and SPIRE), IETF Trust terms (WIMSE draft) | SPIFFE and SPIRE projects (CNCF), IETF WIMSE working group | Yes | Can a new issuer preserve SPIFFE IDs and trust bundles without changes to the apps? |
 | [Token revocation (RFC 7009) and DPoP (RFC 9449)](../technologies/token-revocation-rfc-7009-and-dpop-rfc-9449.md) | IETF terms † | IETF | N/A | Can the owner revoke tokens after switching clients? |
 | [W3C Verifiable Credentials Data Model 2.0](../technologies/verifiable-credentials.md) | W3C permissive document license | W3C | N/A | Can a second app verify an exported credential after the first wallet closes? |
 | [WebAuthn Level 3 (passkeys)](../technologies/webauthn-level-3-passkeys.md) | W3C patent policy, license unchecked † | W3C | N/A | Can the owner sign in after switching devices? |
@@ -34,9 +35,26 @@ Entries are alphabetical within each section. License notes marked † come from
 | [OIDC (OpenID Connect)](../technologies/oidc-openid-connect.md) | standard | identity-authentication | unknown | candidate | Unknown |
 | [Open Badges 3.0](../technologies/open-badges.md) | standard | portable-achievements | prototyped | watching | 2026-12-17 |
 | [Selective Disclosure for JSON Web Tokens (SD-JWT)](../technologies/sd-jwt.md) | standard | share-a-result | prototyped | watching | 2026-12-17 |
+| [SPIFFE, SPIRE and IETF WIMSE](../technologies/spiffe-spire-and-ietf-wimse.md) | standard, specification, software | agent-identity | researched | watching | 2026-12-22 |
 | [Token revocation (RFC 7009) and DPoP (RFC 9449)](../technologies/token-revocation-rfc-7009-and-dpop-rfc-9449.md) | standard | identity-authentication | unknown | candidate | Unknown |
 | [W3C Verifiable Credentials Data Model 2.0](../technologies/verifiable-credentials.md) | standard | portable-claims | compared | watching | 2026-12-17 |
 | [WebAuthn Level 3 (passkeys)](../technologies/webauthn-level-3-passkeys.md) | standard | identity-authentication | unknown | candidate | Unknown |
+
+</details>
+
+## Emerging open specifications
+
+| Technology | License or terms | Steward | Self-host | Portability and lock-in |
+|---|---|---|---|---|
+| [Workload Authorization Grant (WAG)](../technologies/workload-authorization-grant-wag.md) | IETF Trust provisions | Individual Internet-Draft authors | Partial | Will another service trust an identity provider the owner runs or chooses? |
+
+<details>
+<summary>Research status and BrainDrive decisions by use case</summary>
+
+| Technology | Type | Use case | Research | BrainDrive | Reviewed |
+|---|---|---|---|---|---|
+| [Workload Authorization Grant (WAG)](../technologies/workload-authorization-grant-wag.md) | specification, protocol | agent-identity | researched | candidate | 2026-12-22 |
+| [Workload Authorization Grant (WAG)](../technologies/workload-authorization-grant-wag.md) | specification, protocol | permissions-security | researched | watching | 2026-12-22 |
 
 </details>
 

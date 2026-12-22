@@ -19,6 +19,7 @@ Entries are alphabetical within each section. License notes marked † come from
 | [SBOM formats (CycloneDX and SPDX)](../technologies/sbom-formats-cyclonedx-and-spdx.md) | CycloneDX Apache-2.0, SPDX unchecked † | OWASP and Ecma (CycloneDX) | N/A | Which fields survive format conversion? |
 | [Selective Disclosure for JSON Web Tokens (SD-JWT)](../technologies/sd-jwt.md) | IETF Trust provisions | IETF | N/A | Can another verifier check just the result and tell the learner which identifiers remain visible? |
 | [SLSA](../technologies/slsa.md) | Community Specification License 1.0 † | Linux Foundation | N/A | Can another builder produce equivalent evidence? |
+| [SPIFFE, SPIRE and IETF WIMSE](../technologies/spiffe-spire-and-ietf-wimse.md) | Apache-2.0 (SPIFFE and SPIRE), IETF Trust terms (WIMSE draft) | SPIFFE and SPIRE projects (CNCF), IETF WIMSE working group | Yes | Can a new issuer preserve SPIFFE IDs and trust bundles without changes to the apps? |
 | [The Update Framework (TUF)](../technologies/the-update-framework-tuf.md) | Community Specification License † | CNCF | N/A | Who controls the keys when the update host changes? |
 | [Token revocation (RFC 7009) and DPoP (RFC 9449)](../technologies/token-revocation-rfc-7009-and-dpop-rfc-9449.md) | IETF terms † | IETF | N/A | Can the owner revoke tokens after switching clients? |
 
@@ -35,6 +36,7 @@ Entries are alphabetical within each section. License notes marked † come from
 | [SBOM formats (CycloneDX and SPDX)](../technologies/sbom-formats-cyclonedx-and-spdx.md) | specification | permissions-security | unknown | candidate | Unknown |
 | [Selective Disclosure for JSON Web Tokens (SD-JWT)](../technologies/sd-jwt.md) | standard | share-a-result | prototyped | watching | 2026-12-17 |
 | [SLSA](../technologies/slsa.md) | specification, framework | permissions-security | unknown | candidate | Unknown |
+| [SPIFFE, SPIRE and IETF WIMSE](../technologies/spiffe-spire-and-ietf-wimse.md) | standard, specification, software | agent-identity | researched | watching | 2026-12-22 |
 | [The Update Framework (TUF)](../technologies/the-update-framework-tuf.md) | tool | permissions-security | unknown | candidate | Unknown |
 | [Token revocation (RFC 7009) and DPoP (RFC 9449)](../technologies/token-revocation-rfc-7009-and-dpop-rfc-9449.md) | standard | identity-authentication | unknown | candidate | Unknown |
 
@@ -46,6 +48,7 @@ Entries are alphabetical within each section. License notes marked † come from
 |---|---|---|---|---|
 | [in-toto](../technologies/in-toto.md) | Apache-2.0 (attestations) | CNCF | N/A | Can another verifier read the signed claim? |
 | [Thou (Block)](../technologies/thou.md) | Apache-2.0 | Block | Yes | Will a second agent honor rejected memories and restrictions? |
+| [Workload Authorization Grant (WAG)](../technologies/workload-authorization-grant-wag.md) | IETF Trust provisions | Individual Internet-Draft authors | Partial | Will another service trust an identity provider the owner runs or chooses? |
 
 <details>
 <summary>Research status and BrainDrive decisions by use case</summary>
@@ -55,6 +58,8 @@ Entries are alphabetical within each section. License notes marked † come from
 | [in-toto](../technologies/in-toto.md) | specification | permissions-security | unknown | watching | Unknown |
 | [Thou (Block)](../technologies/thou.md) | protocol | portable-personal-context | researched | watching | 2026-12-16 |
 | [Thou (Block)](../technologies/thou.md) | protocol | standing-restrictions | researched | watching | 2026-12-16 |
+| [Workload Authorization Grant (WAG)](../technologies/workload-authorization-grant-wag.md) | specification, protocol | agent-identity | researched | candidate | 2026-12-22 |
+| [Workload Authorization Grant (WAG)](../technologies/workload-authorization-grant-wag.md) | specification, protocol | permissions-security | researched | watching | 2026-12-22 |
 
 </details>
 

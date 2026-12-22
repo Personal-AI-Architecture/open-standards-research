@@ -1465,6 +1465,109 @@
     },
     {
       "categories": [
+        "identity-authentication",
+        "permissions-security"
+      ],
+      "directory": {
+        "portability": "Can a new issuer preserve SPIFFE IDs and trust bundles without changes to the apps?",
+        "section": "standards",
+        "steward": "SPIFFE and SPIRE projects (CNCF), IETF WIMSE working group",
+        "terms": "Apache-2.0 (SPIFFE and SPIRE), IETF Trust terms (WIMSE draft)"
+      },
+      "id": "spiffe-spire-and-ietf-wimse",
+      "last_reviewed": "2026-12-22",
+      "licenses": [
+        {
+          "identifier": "Apache-2.0",
+          "note": "Both project repositories publish the Apache License 2.0.",
+          "scope": "SPIFFE specifications and SPIRE runtime",
+          "verification": "verified"
+        },
+        {
+          "identifier": "IETF Trust Legal Provisions",
+          "note": "The draft cites BCP 78 and BCP 79. Extracted code components must include the Revised BSD license text.",
+          "scope": "WIMSE Workload Credentials draft",
+          "verification": "verified"
+        }
+      ],
+      "name": "SPIFFE, SPIRE and IETF WIMSE",
+      "path": "technologies/spiffe-spire-and-ietf-wimse.md",
+      "self_hostable": "yes",
+      "sources": [
+        {
+          "accessed": "2026-12-16",
+          "id": "spiffe-site",
+          "url": "https://spiffe.io/"
+        },
+        {
+          "accessed": "2026-12-22",
+          "id": "spiffe-repo",
+          "url": "https://github.com/spiffe/spiffe"
+        },
+        {
+          "accessed": "2026-12-22",
+          "id": "spire-repo",
+          "url": "https://github.com/spiffe/spire"
+        },
+        {
+          "accessed": "2026-12-22",
+          "id": "ietf-wimse",
+          "url": "https://datatracker.ietf.org/wg/wimse/about/"
+        },
+        {
+          "accessed": "2026-12-22",
+          "id": "spiffe-overview",
+          "url": "https://spiffe.io/docs/latest/spiffe-about/overview/"
+        },
+        {
+          "accessed": "2026-12-22",
+          "id": "spire-concepts",
+          "url": "https://spiffe.io/docs/latest/spire-about/spire-concepts/"
+        },
+        {
+          "accessed": "2026-12-22",
+          "id": "cncf",
+          "url": "https://www.cncf.io/announcements/2022/09/20/spiffe-and-spire-projects-graduate-from-cloud-native-computing-foundation-incubator/"
+        },
+        {
+          "accessed": "2026-12-22",
+          "id": "workload-creds",
+          "url": "https://datatracker.ietf.org/doc/html/draft-ietf-wimse-workload-creds-03"
+        },
+        {
+          "accessed": "2026-12-22",
+          "id": "wit-svid",
+          "url": "https://github.com/spiffe/spiffe/blob/main/standards/WIT-SVID.md"
+        }
+      ],
+      "summary": "SPIFFE defines how software identifies itself to other services. SPIRE issues those identities. The IETF WIMSE group is developing related credentials for workloads that cross systems.",
+      "types": [
+        "standard",
+        "specification",
+        "software"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "spiffe-site",
+            "spiffe-repo",
+            "spire-repo",
+            "spiffe-overview",
+            "spire-concepts",
+            "ietf-wimse",
+            "workload-creds",
+            "wit-svid"
+          ],
+          "id": "agent-identity",
+          "reason": "An owner can run SPIRE to give each service its own identity. This is useful when several services need to recognize one another across machines. A single laptop may gain little for the work of operating an issuer.",
+          "reconsider_when": "Test issuer replacement when agents run across multiple devices, isolated environments or managed infrastructure.",
+          "research_status": "researched"
+        }
+      ]
+    },
+    {
+      "categories": [
         "permissions-security",
         "discovery-distribution"
       ],
@@ -1896,6 +1999,95 @@
           "id": "standing-restrictions",
           "reason": "An owner can block a tool across sessions. The restriction stays in force when personal memory is off, and a saved preference cannot grant permission to act.",
           "reconsider_when": "Test whether Auth can enforce the same restriction when the owner changes tools or providers and report any gaps in coverage.",
+          "research_status": "researched"
+        }
+      ]
+    },
+    {
+      "categories": [
+        "identity-authentication",
+        "permissions-security"
+      ],
+      "directory": {
+        "portability": "Will another service trust an identity provider the owner runs or chooses?",
+        "section": "emerging",
+        "steward": "Individual Internet-Draft authors",
+        "terms": "IETF Trust provisions"
+      },
+      "id": "workload-authorization-grant-wag",
+      "last_reviewed": "2026-12-22",
+      "licenses": [
+        {
+          "identifier": "IETF Trust Legal Provisions",
+          "note": "The draft cites BCP 78 and BCP 79. Extracted code components must include the Revised BSD license text.",
+          "scope": "Internet-Draft and extracted code components",
+          "verification": "verified"
+        }
+      ],
+      "name": "Workload Authorization Grant (WAG)",
+      "path": "technologies/workload-authorization-grant-wag.md",
+      "self_hostable": "partial",
+      "sources": [
+        {
+          "accessed": "2026-12-22",
+          "id": "ietf-wag",
+          "url": "https://datatracker.ietf.org/doc/html/draft-carleton-workload-authz-grant-02"
+        },
+        {
+          "accessed": "2026-12-16",
+          "id": "ietf-rfc7523",
+          "url": "https://datatracker.ietf.org/doc/html/rfc7523"
+        },
+        {
+          "accessed": "2026-12-16",
+          "id": "ietf-trust",
+          "url": "https://trustee.ietf.org/license-info"
+        },
+        {
+          "accessed": "2026-12-22",
+          "id": "speakeasy",
+          "url": "https://www.speakeasy.com/blog/workload-authorization-grant-in-practice"
+        },
+        {
+          "accessed": "2026-12-22",
+          "id": "batchu",
+          "url": "https://x.com/sagar_batchu/status/2135050206609641678"
+        },
+        {
+          "accessed": "2026-12-22",
+          "id": "anthropic",
+          "url": "https://claude.com/resources/articles/workload-authorization-grant"
+        }
+      ],
+      "summary": "A draft way for an agent to request an OAuth access token under its own identity without registering every agent as a separate client.",
+      "types": [
+        "specification",
+        "protocol"
+      ],
+      "use_cases": [
+        {
+          "braindrive_status": "candidate",
+          "evidence": [
+            "ietf-wag",
+            "ietf-rfc7523",
+            "speakeasy",
+            "batchu",
+            "anthropic"
+          ],
+          "id": "agent-identity",
+          "reason": "A service can recognize a new agent from a provider it already trusts. An owner who moves an agent to another platform may have to establish trust again.",
+          "reconsider_when": "Test an owner-operated issuer with two independent authorization servers, then move the agent and check which access rules survive.",
+          "research_status": "researched"
+        },
+        {
+          "braindrive_status": "watching",
+          "evidence": [
+            "ietf-wag",
+            "speakeasy"
+          ],
+          "id": "permissions-security",
+          "reason": "The authorization server decides what the identified agent may do. Acting on a person's behalf needs a separate delegation mechanism.",
+          "reconsider_when": "Check whether an owner can limit one agent to a single resource, withdraw access and account for tokens already issued.",
           "research_status": "researched"
         }
       ]
