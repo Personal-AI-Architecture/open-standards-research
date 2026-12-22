@@ -12,7 +12,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Code is Apache 2.0 and documentation is CC-BY-4.0 ([repo](https://github.com/agentskills/agentskills)).
-self_hostable: unknown
+directory:
+  section: standards
+  terms: CC BY 4.0 docs, Apache-2.0 code
+  steward: LF Projects, lead maintainers
+  portability: Can another agent run the skill and its scripts?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: skills-plugins

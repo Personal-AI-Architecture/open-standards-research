@@ -12,7 +12,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Proprietary hosted service ([docs](https://vercel.com/docs/ai-gateway)). SDK license not rechecked.
-self_hostable: unknown
+directory:
+  section: alternatives
+  terms: Proprietary service
+  steward: Vercel
+  portability: Can you retain model routing rules on another gateway?
+self_hostable: 'no'
 last_reviewed: null
 use_cases:
 - id: models-inference

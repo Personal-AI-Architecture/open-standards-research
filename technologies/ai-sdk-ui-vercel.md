@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache 2.0, as part of the AI SDK repo ([repo](https://github.com/vercel/ai), read 2026-11-09).
+directory:
+  section: implementations
+  terms: Apache-2.0
+  steward: Vercel
+  portability: Can the UI consume another backend’s stream?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

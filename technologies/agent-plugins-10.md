@@ -13,7 +13,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Spec text is CC-BY-4.0 and code is Apache 2.0 ([site](https://agent-plugins.org), [spec](https://agent-plugins.org/specification)).
-self_hostable: unknown
+directory:
+  section: standards
+  terms: CC BY 4.0 text, Apache-2.0 code
+  steward: Community steering committee
+  portability: Which plugin features survive a host change?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: skills-plugins

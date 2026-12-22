@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: 'Proprietary: all rights reserved, use subject to Anthropic''s Commercial Terms of Service ([repo](https://github.com/anthropics/claude-code)). Wrapping may bar reselling usage. Not confirmed.'
+directory:
+  section: alternatives
+  terms: Proprietary
+  steward: Anthropic
+  portability: Can another coding agent take over the workspace?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

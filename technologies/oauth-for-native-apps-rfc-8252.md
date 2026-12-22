@@ -11,7 +11,12 @@ licenses:
   identifier: null
   verification: unverified
   note: An IETF RFC. Copyright is held by the IETF Trust and the authors under the IETF legal provisions (RFC 9700 uses the same terms; this page not rechecked for 8252).
-self_hostable: unknown
+directory:
+  section: standards
+  terms: IETF terms
+  steward: IETF
+  portability: Does the provider accept a replacement client?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: identity-authentication

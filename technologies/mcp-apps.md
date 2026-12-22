@@ -11,7 +11,12 @@ licenses:
   identifier: null
   verification: unverified
   note: 'Same transition as MCP: new contributions Apache 2.0, older ones still MIT, so check the exact revision ([repo](https://github.com/modelcontextprotocol/ext-apps)).'
-self_hostable: unknown
+directory:
+  section: standards
+  terms: Apache-2.0 and legacy MIT
+  steward: MCP project
+  portability: Can another host render the same app safely?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: interactive-apps

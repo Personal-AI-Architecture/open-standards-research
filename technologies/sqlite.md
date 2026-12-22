@@ -11,7 +11,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Public domain ([about](https://sqlite.org/about.html), per Codex review 2026-11-07).
-self_hostable: unknown
+directory:
+  section: implementations
+  terms: Public domain
+  steward: SQLite and Hwaci
+  portability: Can another application open the database file?
+self_hostable: 'yes'
 last_reviewed: null
 use_cases:
 - id: memory-storage

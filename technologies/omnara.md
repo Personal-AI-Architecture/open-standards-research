@@ -11,7 +11,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache 2.0 ([repo](https://github.com/omnara-ai/omnara)).
-self_hostable: unknown
+directory:
+  section: implementations
+  terms: Apache-2.0
+  steward: Omnara
+  portability: Can the owner move the control plane to another server?
+self_hostable: 'yes'
 last_reviewed: null
 use_cases:
 - id: hosting-deployment

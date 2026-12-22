@@ -1,15 +1,18 @@
-# Open Research for User-Owned AI
+# Open standards and software for user-owned AI
 
-**Build on each other’s research.**
+**What can you take with you when you switch AI systems?** Explore the standards that let different systems work together and the software you can run yourself.
 
-Which parts of an AI system can you replace? What happens to your data, connections and customers when you switch? Explore the alternatives the [BrainDrive team](https://github.com/BrainDriveAI/BrainDrive) considered, what they learned and what remains unproven.
+[Browse the open directory](directory.md) · [Browse by problem](#browse-by-problem) · [Full research catalog](catalog.md)
 
-[Full catalog](catalog.md) · [Comparisons](comparisons/README.md) · [Decisions](decisions/README.md) · [Experiments](experiments/README.md) · [Method](methodology.md) · [JSON](generated/catalog.json)
+| Start here | What to look for |
+|---|---|
+| [Open standards and protocols](directory.md#open-standards-and-protocols) | Can two independently built systems exchange the same data or use the same tools? |
+| [Emerging open specifications](directory.md#emerging-open-specifications) | Which proposals address gaps in today's standards? |
+| [Open-source implementations](directory.md#open-source-implementations) | What can you inspect, run and replace yourself? |
 
-## Start with a decision
+The [BrainDrive team](https://github.com/BrainDriveAI/BrainDrive) prioritizes open standards and technologies that preserve ownership, interoperability and freedom of choice. We also study [commercial and proprietary alternatives](catalog.md#commercial-and-proprietary-alternatives) to understand their capabilities, tradeoffs and gaps in open solutions. Inclusion does not imply endorsement.
 
-- [How can I bill for usage and keep a direct customer relationship?](comparisons/billing.md)
-- [Which runtime should run a specialist agent?](comparisons/agent-frameworks.md)
+Entries appear alphabetically within each section. [How we classify entries](methodology.md#directory-sections) · [Download the full catalog as JSON](generated/catalog.json)
 
 ## Browse by problem
 
@@ -29,6 +32,14 @@ Which parts of an AI system can you replace? What happens to your data, connecti
 - [How do I measure behavior, cost and reliability?](categories/observability-evals.md)
 - [Where can the owner run the system?](categories/hosting-deployment.md)
 - [Who can change the rules and how can the community respond?](categories/governance.md)
+
+## Compare options
+
+- [Can I prove a skill without disclosing my full record?](comparisons/portable-credentials.md)
+- [How can I bill for usage and keep a direct customer relationship?](comparisons/billing.md)
+- [Which runtime should run a specialist agent?](comparisons/agent-frameworks.md)
+
+[Comparisons](comparisons/README.md) · [Decisions](decisions/README.md) · [Experiments](experiments/README.md) · [Method](methodology.md)
 
 ## Follow the roadmap
 

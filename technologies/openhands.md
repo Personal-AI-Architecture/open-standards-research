@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: MIT ([repo](https://github.com/OpenHands/OpenHands)).
+directory:
+  section: implementations
+  terms: MIT
+  steward: Unknown
+  portability: Can a second runtime reuse the workspace?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

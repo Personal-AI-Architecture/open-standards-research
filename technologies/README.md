@@ -1,3 +1,3 @@
 # Technology records
 
-[Alphabetical catalog](../catalog.md)
+[Open directory](../directory.md) · [Full research catalog](../catalog.md)

@@ -12,7 +12,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache 2.0 ([repo](https://github.com/oracle/agent-spec)).
-self_hostable: unknown
+directory:
+  section: standards
+  terms: Apache-2.0
+  steward: Oracle
+  portability: Can a second runtime execute the same agent?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: agent-frameworks

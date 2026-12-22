@@ -11,7 +11,12 @@ licenses:
   identifier: null
   verification: unverified
   note: The spec and the semantic conventions repos are Apache 2.0 ([spec](https://github.com/open-telemetry/opentelemetry-specification), [conventions](https://github.com/open-telemetry/semantic-conventions)).
-self_hostable: unknown
+directory:
+  section: standards
+  terms: Apache-2.0 (spec)
+  steward: CNCF
+  portability: Can you switch collectors without losing traces?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: observability-evals

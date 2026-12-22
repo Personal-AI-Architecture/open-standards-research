@@ -8,6 +8,11 @@ licenses: []
 sources: []
 gap: Obtain primary evidence and license terms.
 last_reviewed: null
+directory:
+  section: pending
+  terms: Unknown
+  steward: Unknown
+  portability: What would an owner need to move or replace?
 self_hostable: unknown
 use_cases:
   - id: discovery

@@ -12,6 +12,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache 2.0 ([repo](https://github.com/vercel-labs/durable-harness)).
+directory:
+  section: implementations
+  terms: Apache-2.0
+  steward: Vercel Labs
+  portability: Can another host replay the execution log?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

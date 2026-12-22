@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache 2.0 ([repo](https://github.com/strands-agents/harness-sdk)).
+directory:
+  section: implementations
+  terms: Apache-2.0
+  steward: AWS
+  portability: Which agent features depend on the harness?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

@@ -12,6 +12,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Proprietary service.
+directory:
+  section: alternatives
+  terms: Proprietary service
+  steward: Anthropic
+  portability: Can you move sessions to another provider?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

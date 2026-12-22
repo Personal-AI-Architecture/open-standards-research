@@ -11,7 +11,12 @@ licenses:
   identifier: null
   verification: unverified
   note: The NIPs are public domain ([NIPs README](https://github.com/nostr-protocol/nips), read 2026-11-09). Licenses of client and relay software vary and were not rechecked.
-self_hostable: unknown
+directory:
+  section: standards
+  terms: Public domain (NIPs)
+  steward: Community
+  portability: Can the owner move keys and switch relays?
+self_hostable: 'not-applicable'
 last_reviewed: null
 use_cases:
 - id: ai-communication

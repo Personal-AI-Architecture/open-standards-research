@@ -12,6 +12,11 @@ licenses:
   identifier: null
   verification: unverified
   note: Proprietary service. SDK license not stated.
+directory:
+  section: alternatives
+  terms: Proprietary service
+  steward: Vercel
+  portability: Can you export schedules and retry settings?
 self_hostable: unknown
 last_reviewed: null
 use_cases:

@@ -11,7 +11,12 @@ licenses:
   identifier: null
   verification: unverified
   note: Apache 2.0 ([repo](https://github.com/vercel/workflow)).
-self_hostable: unknown
+directory:
+  section: implementations
+  terms: Apache-2.0
+  steward: Vercel
+  portability: Can you resume workflows on a self-hosted backend?
+self_hostable: 'yes'
 last_reviewed: null
 use_cases:
 - id: scheduling-workflows

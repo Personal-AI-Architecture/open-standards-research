@@ -11,6 +11,11 @@ licenses:
   identifier: null
   verification: unverified
   note: MIT ([site](https://opencode.ai)). Resale terms not checked.
+directory:
+  section: implementations
+  terms: MIT
+  steward: Anomaly
+  portability: Which tools and preferences move with the project?
 self_hostable: unknown
 last_reviewed: null
 use_cases:
